@@ -10,7 +10,7 @@ const seriesOf=fair=>fair.seriesKey||(/코믹월드/i.test(fair.title)?"comic-wo
 const editionOf=value=>Number(value.match(/제\s*(\d+)\s*회/)?.[1]||value.match(/v\.?\s*(\d+)/i)?.[1]||value.match(/(?:코믹월드|일러스타\s*페스)\s*(\d+)/i)?.[1]||0);
 const editionStyle=value=>/제\s*\d+\s*회/.test(value)?"ordinal":/v\.?\s*\d+/i.test(value)?"version":/코믹월드\s*\d+/i.test(value)?"comic-world":/일러스타\s*페스\s*\d+/i.test(value)?"illustar-fes":null;
 const discoveryName=fair=>fair.discoveryQuery||(/코믹월드/i.test(fair.title)?"코믹월드":/일러스타\s*페스/i.test(fair.title)?"일러스타 페스":(fair.crawlKeywords?.[0]||fair.title||fair.short).replace(/20\d{2}/g,"").replace(/제\s*\d+\s*회/g,"").replace(/v\.?\s*\d+/gi,"").trim());
-const discoveryPlan=fair=>{const seriesKey=seriesOf(fair),existing=fairs.filter(item=>seriesOf(item)===seriesKey),latestYear=Math.max(new Date().getUTCFullYear()-1,...existing.map(item=>Number(item.start?.slice(0,4)||item.title.match(/20\d{2}/)?.[0]||0))),latestEdition=Math.max(0,...existing.map(item=>editionOf(item.title))),style=existing.map(item=>editionStyle(item.title)).find(Boolean)||null,nextMarker=latestEdition?(/comic-world|illustar-fes/.test(style||"")?String(latestEdition+1):style==="version"?`V.${latestEdition+1}`:`제${latestEdition+1}회`):String(latestYear+1),query=`${discoveryName(fair)} ${nextMarker}`.trim();return{seriesKey,latestYear,latestEdition,style,nextMarker,query,url:`https://search.naver.com/search.naver?where=nexearch&query=${encodeURIComponent(query)}`}};
+const discoveryPlan=fair=>{const seriesKey=seriesOf(fair),existing=fairs.filter(item=>seriesOf(item)===seriesKey),latestYear=Math.max(new Date().getUTCFullYear()-1,...existing.filter(item=>item.start||!item.scheduledMonth).map(item=>Number(item.start?.slice(0,4)||item.title.match(/20\d{2}/)?.[0]||0))),latestEdition=Math.max(0,...existing.map(item=>editionOf(item.title))),style=existing.map(item=>editionStyle(item.title)).find(Boolean)||null,nextMarker=latestEdition?(/comic-world|illustar-fes/.test(style||"")?String(latestEdition+1):style==="version"?`V.${latestEdition+1}`:`제${latestEdition+1}회`):String(latestYear+1),query=`${discoveryName(fair)} ${nextMarker}`.trim();return{seriesKey,latestYear,latestEdition,style,nextMarker,query,url:`https://search.naver.com/search.naver?where=nexearch&query=${encodeURIComponent(query)}`}};
 const titleForYear=(value,year)=>/20\d{2}/.test(value)?value.replace(/20\d{2}/,year):`${value} ${year}`;
 const titleForEdition=(value,edition)=>/제\s*\d+\s*회/.test(value)?value.replace(/제\s*\d+\s*회/,`제${edition}회`):/v\.?\s*\d+/i.test(value)?value.replace(/v\.?\s*\d+/i,`V.${edition}`):/(코믹월드|일러스타\s*페스)\s*\d+/i.test(value)?value.replace(/((?:코믹월드|일러스타\s*페스)\s*)\d+/i,`$1${edition}`):value;
 const iso=(y,m,d)=>`${y}-${String(m).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
@@ -25,6 +25,10 @@ const extractDateRanges=text=>{
  for(const match of text.matchAll(/(20\d{2})年\s*(\d{1,2})月\s*(\d{1,2})日[^\d]{0,20}[~～–—-]\s*(?:(20\d{2})年)?\s*(?:(\d{1,2})月)?\s*(\d{1,2})日/g))add(match[1],match[2],match[3],match[4],match[5],match[6]);
  for(const match of text.matchAll(/(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\s+(\d{1,2})(?:st|nd|rd|th)?\s*[-–—]\s*(\d{1,2})(?:st|nd|rd|th)?[,]?\s*(20\d{2})/gi))add(match[4],months[match[1].toLowerCase()],match[2],null,null,match[3]);
  for(const match of text.matchAll(/(\d{1,2})\s*[-–—]\s*(\d{1,2})\s+(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[,]?\s*(20\d{2})/gi))add(match[4],months[match[3].toLowerCase()],match[1],null,null,match[2]);
+ for(const match of text.matchAll(/(\d{1,2})\s+([a-z]{3,9})\s*[-–—]\s*(\d{1,2})\s+([a-z]{3,9})[,]?\s*(20\d{2})/gi)){
+  const startMonth=months[match[2].toLowerCase()],endMonth=months[match[4].toLowerCase()];
+  if(startMonth&&endMonth&&startMonth<endMonth)add(match[5],startMonth,match[1],null,endMonth,match[3]);
+ }
  return [...new Map(found.map(item=>[`${item.start}|${item.end}`,item])).values()];
 };
 const linksFrom=(html,base)=>[...html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)].flatMap(match=>{try{const url=new URL(match[1].replaceAll("&amp;","&"),base).href,label=strip(match[2]);return /^https?:/.test(url)&&label?[{url,label}]:[]}catch{return[]}});
@@ -113,14 +117,21 @@ for (let offset = 0; offset < registered.length; offset += 6) {
      .sort((left, right) => (right.start || "").localeCompare(left.start || ""))[0];
     const title = nextEdition ? titleForEdition(latest.title, nextEdition) : titleForYear(latest.title, nextYear);
     const short = nextEdition ? titleForEdition(latest.short, nextEdition) : titleForYear(latest.short, nextYear);
-    const clone = {
+    const pending = fairs.find(item => seriesOf(item) === seriesKey && !item.start &&
+     item.scheduledMonth?.startsWith(`${nextYear}-`));
+    const entry = pending || {
      ...latest, id: Math.max(...fairs.map(item => item.id)) + 1, title, short, ...eventDate,
      venue: "세부 행사장 공식 발표 확인", fee: "공식 안내 확인", source: detailPage.url,
      crawlSources: [...new Set([...(latest.crawlSources || []), latest.source])],
      annual: true, seriesKey, verifiedAt: checkedAt.slice(0, 10),
     };
-    fairs.push(clone);
-    discoveredEvent = {seriesKey, title, ...eventDate, source: clone.source, discoveryQuery: plan.query};
+    if (pending) {
+     Object.assign(pending, eventDate, {source: detailPage.url, verifiedAt: checkedAt.slice(0, 10)});
+     delete pending.scheduledMonth;
+    } else {
+     fairs.push(entry);
+    }
+    discoveredEvent = {seriesKey, title: entry.title, ...eventDate, source: entry.source, discoveryQuery: plan.query};
     discovered.push(discoveredEvent);
    }
   }

@@ -1187,6 +1187,55 @@
     "verifiedAt": "2026-12-01"
   },
   {
+    "area": "해외",
+    "overseas": true,
+    "category": "IP",
+    "color": "#e9dc9a",
+    "text": "#111315",
+    "icon": "▤",
+    "annual": true,
+    "title": "Licensing China 2027",
+    "short": "Licensing China",
+    "start": "2027-03-31",
+    "end": "2027-04-02",
+    "venue": "선전 월드 전시컨벤션센터",
+    "country": "중국",
+    "fee": "무료·참관 등록",
+    "organizer": "Messe Frankfurt (HK) 등",
+    "description": "캐릭터·브랜드 IP와 라이선스 상품을 전시하고 라이선서와 제조사·유통사를 연결하는 선전 전문 박람회입니다.",
+    "source": "https://licensing-china.hk.messefrankfurt.com/shenzhen/en.html",
+    "crawlSources": [
+      "https://licensing-china.hk.messefrankfurt.com/shenzhen/en/planning-preparation/visitors.html"
+    ],
+    "discoveryQuery": "Licensing China",
+    "seriesKey": "licensing-china-shenzhen",
+    "id": 63,
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "area": "해외",
+    "overseas": true,
+    "category": "IP",
+    "color": "#e9dc9a",
+    "text": "#111315",
+    "icon": "▤",
+    "annual": true,
+    "title": "Bologna Licensing Trade Fair / Kids 2027",
+    "short": "볼로냐 라이선싱 페어",
+    "start": "2027-04-05",
+    "end": "2027-04-08",
+    "venue": "볼로냐 피에레",
+    "country": "이탈리아",
+    "fee": "공식 참관권 안내 확인",
+    "organizer": "BolognaFiere",
+    "description": "볼로냐 아동도서전과 함께 열리는 아동·청소년 캐릭터 및 브랜드 라이선싱 전문 전시입니다.",
+    "source": "https://www.bolognachildrensbookfair.com/en/about/bologna-licensing-trade-fair/10822.html",
+    "discoveryQuery": "Bologna Licensing Trade Fair / Kids",
+    "seriesKey": "bologna-licensing-trade-fair",
+    "id": 64,
+    "verifiedAt": "2026-12-01"
+  },
+  {
     "id": 37,
     "title": "2027 수원 일러스트코리아",
     "short": "수원 일러스트코리아",
@@ -1470,6 +1519,60 @@
     "verifiedAt": "2026-12-01"
   },
   {
+    "id": 66,
+    "title": "2027 ACE Fair",
+    "short": "광주 ACE Fair",
+    "start": "2027-09-23",
+    "end": "2027-09-26",
+    "venue": "김대중컨벤션센터",
+    "area": "광주",
+    "category": "IP",
+    "color": "#ee7aaa",
+    "text": "#fff",
+    "icon": "◆",
+    "fee": "공식 참관 안내 확인",
+    "organizer": "문화체육관광부·광주 지자체 등",
+    "description": "방송, 애니메이션, 캐릭터, 웹툰, 게임 등 문화콘텐츠 IP를 전시하고 국내외 비즈니스 상담을 연결하는 종합 콘텐츠 페어입니다.",
+    "source": "https://clik.nanet.go.kr/event/detail.do?eventId=2614198",
+    "crawlKeywords": [
+      "ACE Fair",
+      "에이스페어"
+    ],
+    "crawlSources": [
+      "https://www.acefair.or.kr/",
+      "https://www.gicon.or.kr/"
+    ],
+    "annual": true,
+    "seriesKey": "gwangju-ace-fair",
+    "verifiedAt": "2026-12-01"
+  },
+  {
+    "area": "해외",
+    "overseas": true,
+    "category": "IP",
+    "color": "#e9dc9a",
+    "text": "#111315",
+    "icon": "▤",
+    "annual": true,
+    "title": "Brand Licensing Europe 2027",
+    "short": "Brand Licensing Europe",
+    "start": "2027-09-28",
+    "end": "2027-09-30",
+    "venue": "엑셀 런던",
+    "country": "영국",
+    "fee": "공식 참관 등록 안내 확인",
+    "organizer": "Informa Markets",
+    "description": "캐릭터·엔터테인먼트·브랜드 IP를 유통사, 제조사, 라이선시와 연결하는 유럽 라이선싱 전문 전시입니다.",
+    "source": "https://www.brandlicensing.eu/",
+    "crawlSources": [
+      "https://www.brandlicensing.eu/attend/register-interest/"
+    ],
+    "discoveryQuery": "Brand Licensing Europe",
+    "seriesKey": "brand-licensing-europe",
+    "id": 65,
+    "verifiedAt": "2026-12-01"
+  },
+  {
     "id": 46,
     "title": "2027 인천 일러스트코리아",
     "short": "인천 일러스트코리아",
@@ -1545,6 +1648,31 @@
       "https://www.akei.or.kr/bbs/board.php?bo_table=schedule"
     ],
     "verifiedAt": "2026-11-23"
+  },
+  {
+    "id": 67,
+    "title": "캐릭터 라이선싱 페어 2027",
+    "short": "캐릭터 라이선싱",
+    "start": "",
+    "end": "",
+    "venue": "공식 발표 확인",
+    "area": "서울",
+    "category": "캐릭터",
+    "color": "#f8d55c",
+    "text": "#322b20",
+    "icon": "●",
+    "fee": "공식 참관 안내 확인",
+    "organizer": "문화체육관광부·한국콘텐츠진흥원·코엑스",
+    "description": "캐릭터, 애니메이션, 게임, 완구, 굿즈 등 국내외 콘텐츠 IP를 만나는 라이선싱 페어입니다.",
+    "source": "https://www.youtube.com/watch?v=i3xTbdxvPRo",
+    "crawlSources": [
+      "https://characterfair.kr/",
+      "https://welcon.kocca.kr/ko/event/schedule"
+    ],
+    "annual": true,
+    "seriesKey": "character-licensing-fair-korea",
+    "verifiedAt": "2026-12-01",
+    "scheduledMonth": "2027-07"
   },
   {
     "id": 49,
