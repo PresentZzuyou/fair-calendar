@@ -1,4 +1,5 @@
 import {appendFile,readFile,writeFile} from "node:fs/promises";
+import {setTimeout as delay} from "node:timers/promises";
 const dataFile=new URL("../app/fairs.generated.json",import.meta.url);
 const reportFile=new URL("../app/crawl-report.generated.json",import.meta.url);
 const annualAuditFile=new URL("../app/annual-audit.generated.json",import.meta.url);
@@ -32,7 +33,40 @@ const extractDateRanges=text=>{
  return [...new Map(found.map(item=>[`${item.start}|${item.end}`,item])).values()];
 };
 const linksFrom=(html,base)=>[...html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)].flatMap(match=>{try{const url=new URL(match[1].replaceAll("&amp;","&"),base).href,label=strip(match[2]);return /^https?:/.test(url)&&label?[{url,label}]:[]}catch{return[]}});
-const fetchPage=async url=>{if(pageCache.has(url))return pageCache.get(url);const task=fetch(new URL(url),{signal:AbortSignal.timeout(8000),headers:{"user-agent":"ContentFairCalendar/1.4 (+official-event-monitoring; automatic-discovery)",accept:"text/html,application/xhtml+xml","accept-language":"ko-KR,ko;q=0.9,en;q=0.7"}}).then(async r=>{if(!r.ok)throw new Error(`HTTP ${r.status}`);const html=await r.text();return{text:strip(html),links:linksFrom(html,url)}});pageCache.set(url,task);return task};
+const fetchPage = url => {
+ if (!pageCache.has(url)) pageCache.set(url, readPage(new URL(url)));
+ return pageCache.get(url);
+};
+
+async function readPage(url) {
+ for (let attempt = 1; ; attempt++) {
+  let response;
+  try {
+   response = await fetch(url, {
+    signal: AbortSignal.timeout(8000),
+    headers: {
+     "user-agent": "ContentFairCalendar/1.4 (+official-event-monitoring; automatic-discovery)",
+     accept: "text/html,application/xhtml+xml",
+     "accept-language": "ko-KR,ko;q=0.9,en;q=0.7",
+    },
+   });
+   if (!response.ok) {
+    await response.body?.cancel();
+    throw new Error(`HTTP ${response.status}`);
+   }
+   const html = await response.text();
+   return {text: strip(html), links: linksFrom(html, url), attempts: attempt};
+  } catch (error) {
+   const retryable = !response || response.ok ||
+    [408, 425, 429].includes(response.status) || response.status >= 500;
+   if (!retryable || attempt === 3) throw Object.assign(error, {attempts: attempt});
+   const retryAfter = response?.headers.get("retry-after");
+   const retryAfterMs = retryAfter && (Number.isFinite(Number(retryAfter))
+    ? Number(retryAfter) * 1000 : Date.parse(retryAfter) - Date.now());
+   await delay(Math.max(attempt * 1000, Math.min(10_000, retryAfterMs || 0)));
+  }
+ }
+}
 const isSearchUrl=url=>{try{return /(^|\.)search\.naver\.com$|(^|\.)search\.daum\.net$|(^|\.)bing\.com$/.test(new URL(url).hostname)}catch{return false}};
 const officialDiscoveryUrls=fair=>{const configured=[fair.source,...(fair.crawlSources||[]),...(fair.discoverySources||[])].filter(url=>url&&!isSearchUrl(url)),derived=configured.flatMap(url=>{try{const parsed=new URL(url),urls=[`${parsed.origin}/`];if(parsed.hostname==="www.coex.co.kr"&&parsed.pathname.includes("/exhibitions/"))urls.push(`${parsed.origin}/event/full-schedules/`);return urls}catch{return[]}});return[...new Set([...configured,...derived])]};
 const knownDetailPage = plan => {
@@ -49,7 +83,7 @@ const inspectSource = async url => {
  try {
   return {url, kind, status: "ok", ...await fetchPage(url)};
  } catch (error) {
-  return {url, kind, status: "unreachable", error: error.message};
+  return {url, kind, status: "unreachable", error: error.message, attempts: error.attempts ?? 1};
  }
 };
 
@@ -136,7 +170,7 @@ for (let offset = 0; offset < registered.length; offset += 6) {
    }
   }
   const searchChecks=checks.filter(item=>item.kind==="search"),officialChecks=checks.filter(item=>item.kind==="official"),searchReachable=searchChecks.some(item=>item.status==="ok"),officialReachable=officialChecks.some(item=>item.status==="ok"),discoveryStatus=discoveredEvent?"found":"needs-review";
-  results.push({id:fair.id,title:fair.title,seriesKey:plan.seriesKey,status,...(reason?{reason,nextCheck:"next scheduled run"}:{}),source:fair.source,verification:{status,...(reason?{reason}:{}),officialSourcesChecked:officialChecks.length,officialSourcesReachable:officialChecks.filter(item=>item.status==="ok").length},discovery:{query:plan.query,url:plan.url,status:discoveryStatus,searchStatus:searchReachable?"reachable":searchChecks.length?"blocked":"not-configured",officialFallbackStatus:officialReachable?"checked":"blocked",...(discoveredEvent?{event:discoveredEvent}:{})},sourceChecks:checks.map(({url,status,kind,error})=>({url,status,kind,...(error?{error}: {})}))});
+  results.push({id:fair.id,title:fair.title,seriesKey:plan.seriesKey,status,...(reason?{reason,nextCheck:"next scheduled run"}:{}),source:fair.source,verification:{status,...(reason?{reason}:{}),officialSourcesChecked:officialChecks.length,officialSourcesReachable:officialChecks.filter(item=>item.status==="ok").length},discovery:{query:plan.query,url:plan.url,status:discoveryStatus,searchStatus:searchReachable?"reachable":searchChecks.length?"blocked":"not-configured",officialFallbackStatus:officialReachable?"checked":"blocked",...(discoveredEvent?{event:discoveredEvent}:{})},sourceChecks:checks.map(({url,status,kind,attempts,error})=>({url,status,kind,attempts,...(error?{error}: {})}))});
  }
 }
 fairs.sort((a,b)=>(a.start||"9999").localeCompare(b.start||"9999")||a.title.localeCompare(b.title,"ko"));
@@ -159,12 +193,18 @@ const editionGaps = [...editionsBySeries].flatMap(([seriesKey, editions]) => {
   return start < end ? [{seriesKey, start, end: end - 1}] : [];
  });
 });
+const officialSources = new Map(results.flatMap(result => result.sourceChecks)
+ .filter(check => check.kind === "official").map(check => [check.url, check]));
+const recovered = [...officialSources.values()].filter(check => check.status === "ok" && check.attempts > 1);
+const unavailable = results.filter(result => result.verification.officialSourcesReachable === 0);
 const coverage = {registered: registered.length, checked: results.length, review, editionGaps};
 if (coverage.checked !== coverage.registered) throw new Error("Incomplete fair audit");
 if (process.env.GITHUB_STEP_SUMMARY) {
  const lines = [
   "## 페어 일정 점검",
   `등록 행사 ${coverage.checked}/${coverage.registered}건 점검 · 신규 ${discovered.length}건`,
+  `재시도로 복구한 공식 출처 ${recovered.length}개 · 공식 출처에 접속하지 못한 행사 ${unavailable.length}건`,
+  ...unavailable.map(result => `- ${result.title}`),
   "", "### 다음 회차 공식 일정 재확인", ...review.map(query => `- ${query}`),
   "", "### 회차 번호 공백", ...editionGaps.map(gap => `- ${gap.seriesKey} ${gap.start}~${gap.end}`),
   "", "### 등록 일정 재확인",
@@ -178,7 +218,7 @@ if(process.env.CRAWL_DRY_RUN!=="1"){
  if(fullAudit){const series=[...new Set(fairs.map(seriesOf))].map(seriesKey=>{const events=fairs.filter(item=>seriesOf(item)===seriesKey),checks=results.filter(item=>item.seriesKey===seriesKey),targetYearEvents=events.filter(item=>item.start?.startsWith(`${targetYear}-`)),needsManualReview=!checks.length||checks.every(item=>item.discovery?.status==="needs-review");return{seriesKey,title:events.at(-1)?.title||events[0]?.title,targetYearEvents:targetYearEvents.map(item=>({title:item.title,start:item.start,end:item.end,source:item.source})),status:targetYearEvents.length?"scheduled":needsManualReview?"needs-manual-review":"checked-awaiting-announcement",officialSourcesReachable:Math.max(0,...checks.map(item=>item.verification?.officialSourcesReachable||0))}}),auditSummary=series.reduce((all,item)=>({...all,[item.status]:(all[item.status]||0)+1}),{});await writeFile(annualAuditFile,JSON.stringify({checkedAt,mode:"annual-full-audit",targetYear,seriesTotal:series.length,summary:auditSummary,series},null,2)+"\n")}
 }
 console.table(results.map(({title,status})=>({title,status})));console.log("Discovered",discovered);console.log("Summary",summary);console.log("Coverage",coverage);if(fullAudit)console.log(`Annual full audit completed for ${targetYear}`);
-if (results.length && results.every(result => result.sourceChecks.every(check => check.status === "unreachable"))) {
- console.error("No fair sources could be reached.");
+if (results.length && unavailable.length === results.length) {
+ console.error("No official fair sources could be reached.");
  process.exitCode = 1;
 }

@@ -43,17 +43,26 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Refresh official fair data
-        id: crawl
-        run: npm run crawl:fairs
+      - name: Refresh and validate fair data
         env:
           FULL_AUDIT: ${{ (github.event_name == 'schedule' && github.event.schedule == '15 21 30 9 *') || inputs.full_audit }}
-        continue-on-error: true
+        run: |
+          for attempt in 1 2 3; do
+            if npm run crawl:fairs && FAIR_CRAWL_OUTCOME=success node scripts/check-fair-coverage.mjs; then
+              echo "수집 및 검증 성공 (${attempt}/3회차)" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            echo "::warning::수집 또는 검증 실패 (${attempt}/3회차)"
+            if [ "$attempt" -lt 3 ]; then
+              git restore --source=HEAD -- app/fairs.generated.json app/crawl-report.generated.json app/annual-audit.generated.json
+              sleep "$((attempt * 15))"
+            fi
+          done
+          echo "::error::수집 또는 검증이 3회 모두 실패했습니다. 마지막 배포를 유지합니다."
+          exit 1
 
-      - name: Check for missing fair schedules
-        env:
-          FAIR_CRAWL_OUTCOME: ${{ steps.crawl.outcome }}
-        run: node scripts/check-fair-coverage.mjs
+      - name: Verify server rendering
+        run: npm test
 
       - name: Save crawl result changes
         run: |
