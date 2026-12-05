@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-04T10:36:46.075Z",
-  "runId": "47317381427",
+  "checkedAt": "2026-12-05T02:51:17.159Z",
+  "runId": "47469851903",
   "runAttempt": "1",
   "summary": {
     "verification": {
-      "verified": 20,
-      "auto-recheck": 47
+      "verified": 22,
+      "auto-recheck": 45
     },
     "discovery": {
       "needs-review": 67
@@ -1331,8 +1331,8 @@
       "source": "https://illustrationkorea.co.kr/coex/",
       "verification": {
         "status": "verified",
-        "officialSourcesChecked": 9,
-        "officialSourcesReachable": 9
+        "officialSourcesChecked": 8,
+        "officialSourcesReachable": 8
       },
       "discovery": {
         "query": "일러스트코리아 2028",
@@ -1404,12 +1404,6 @@
         },
         {
           "url": "https://illustrationkorea.co.kr/at/illustrationkorea2024/",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
-        },
-        {
-          "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&uid=210",
           "status": "ok",
           "kind": "official",
           "attempts": 1
@@ -1743,7 +1737,7 @@
           "attempts": 1
         },
         {
-          "url": "http://comicw.net/g/all.php?fare=337&keyword=%EA%B3%B5%EA%B3%B5%EC%9D%BC&clear_keyword=1",
+          "url": "http://comicw.net/g/all.php?fare=337&keyword=%EC%A3%A0%EC%A3%A0&clear_keyword=1",
           "status": "ok",
           "kind": "official",
           "attempts": 1
@@ -1816,8 +1810,8 @@
       "verification": {
         "status": "auto-recheck",
         "reason": "date-not-confirmed",
-        "officialSourcesChecked": 11,
-        "officialSourcesReachable": 10
+        "officialSourcesChecked": 14,
+        "officialSourcesReachable": 13
       },
       "discovery": {
         "query": "어르니마켓 제10회",
@@ -1884,10 +1878,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%A0%9C9%ED%9A%8C%20%EC%96%B4%EB%A5%B4%EB%8B%88%EB%A7%88%EC%BC%93",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%96%B4%EB%A5%B4%EB%8B%88%EB%A7%88%EC%BC%93",
@@ -1909,7 +1902,25 @@
           "attempts": 1
         },
         {
-          "url": "https://blog.naver.com/okeydokey-aug21/224467591609",
+          "url": "https://blog.naver.com/jeongss101/224453732281",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://blog.naver.com/vuilder/224428079851",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://blog.naver.com/nana345678/224444560659",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://blog.naver.com/zzatulipick/224428191709",
           "status": "ok",
           "kind": "official",
           "attempts": 1
@@ -1990,17 +2001,15 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EB%AC%B8%EA%B5%AC%EC%83%9D%ED%99%9C%EC%82%B0%EC%97%85%EC%A0%84%20SISOFAIR%202026",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%84%9C%EC%9A%B8%EA%B5%AD%EC%A0%9C%EB%AC%B8%EA%B5%AC%EC%82%AC%EB%AC%B4%EC%9A%A9%ED%92%88%EC%A0%84%EC%8B%9C%ED%9A%8C%202027",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=%EC%84%9C%EC%9A%B8%EA%B5%AD%EC%A0%9C%EB%AC%B8%EA%B5%AC%EC%82%AC%EB%AC%B4%EC%9A%A9%ED%92%88%EC%A0%84%EC%8B%9C%ED%9A%8C%202027",
@@ -2014,15 +2023,12 @@
       "id": 25,
       "title": "코믹월드 338 수원",
       "seriesKey": "comic-world",
-      "status": "auto-recheck",
-      "reason": "date-not-confirmed",
-      "nextCheck": "next scheduled run",
+      "status": "verified",
       "source": "https://comicw.net/g/pre.php?ca=20",
       "verification": {
-        "status": "auto-recheck",
-        "reason": "date-not-confirmed",
-        "officialSourcesChecked": 3,
-        "officialSourcesReachable": 3
+        "status": "verified",
+        "officialSourcesChecked": 5,
+        "officialSourcesReachable": 5
       },
       "discovery": {
         "query": "코믹월드 345",
@@ -2052,10 +2058,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20338%20%EC%88%98%EC%9B%90",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20345",
@@ -2067,6 +2072,18 @@
           "url": "https://search.daum.net/search?q=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20345",
           "status": "ok",
           "kind": "search",
+          "attempts": 1
+        },
+        {
+          "url": "https://comicw.net/c/408",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "http://comicw.net/g/all.php?fare=338&keyword=%EC%A3%A0%EC%A3%A0&clear_keyword=1",
+          "status": "ok",
+          "kind": "official",
           "attempts": 1
         }
       ]
@@ -2179,10 +2196,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EB%B6%80%EC%82%B0%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4%20V.7",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EB%B6%80%EC%82%B0%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4%20V.8",
@@ -2539,13 +2555,13 @@
           "attempts": 1
         },
         {
-          "url": "https://wefe.kr/",
+          "url": "https://www.wefe.kr/index.php",
           "status": "ok",
           "kind": "official",
           "attempts": 1
         },
         {
-          "url": "https://www.wefe.kr/works/online.php",
+          "url": "https://www.wefe.kr/support/notice_view.php?idx=1",
           "status": "ok",
           "kind": "official",
           "attempts": 1
@@ -2560,8 +2576,8 @@
       "source": "https://welcon.kocca.kr/mobile/ko/event/content-ip-market-2026--571",
       "verification": {
         "status": "verified",
-        "officialSourcesChecked": 11,
-        "officialSourcesReachable": 11
+        "officialSourcesChecked": 10,
+        "officialSourcesReachable": 10
       },
       "discovery": {
         "query": "콘텐츠IP 마켓 2027",
@@ -2609,16 +2625,16 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2026%20%EC%BD%98%ED%85%90%EC%B8%A0IP%20%EB%A7%88%EC%BC%93",
-          "status": "ok",
-          "kind": "search",
-          "attempts": 1
-        },
-        {
-          "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%98%ED%85%90%EC%B8%A0IP%20%EB%A7%88%EC%BC%93%202027",
           "status": "unreachable",
           "kind": "search",
           "attempts": 1,
           "error": "HTTP 403"
+        },
+        {
+          "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%98%ED%85%90%EC%B8%A0IP%20%EB%A7%88%EC%BC%93%202027",
+          "status": "ok",
+          "kind": "search",
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=%EC%BD%98%ED%85%90%EC%B8%A0IP%20%EB%A7%88%EC%BC%93%202027",
@@ -2646,12 +2662,6 @@
         },
         {
           "url": "https://ipmarket.kr/community/notice.php?admin_mode=read&no=91",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
-        },
-        {
-          "url": "https://welcon.kocca.kr/ko/event/content-ip-market-2026--571",
           "status": "ok",
           "kind": "official",
           "attempts": 1
@@ -2801,15 +2811,12 @@
       "id": 57,
       "title": "코믹월드 340 WINTER 2026",
       "seriesKey": "comic-world",
-      "status": "auto-recheck",
-      "reason": "date-not-confirmed",
-      "nextCheck": "next scheduled run",
+      "status": "verified",
       "source": "https://m.comicw.net/c/421",
       "verification": {
-        "status": "auto-recheck",
-        "reason": "date-not-confirmed",
-        "officialSourcesChecked": 5,
-        "officialSourcesReachable": 5
+        "status": "verified",
+        "officialSourcesChecked": 7,
+        "officialSourcesReachable": 7
       },
       "discovery": {
         "query": "코믹월드 345",
@@ -2866,6 +2873,18 @@
           "url": "https://search.daum.net/search?q=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20345",
           "status": "ok",
           "kind": "search",
+          "attempts": 1
+        },
+        {
+          "url": "https://comicw.net/free/18120",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://comicw.net/free/18119",
+          "status": "ok",
+          "kind": "official",
           "attempts": 1
         }
       ]
@@ -3122,8 +3141,8 @@
       "verification": {
         "status": "auto-recheck",
         "reason": "date-not-confirmed",
-        "officialSourcesChecked": 5,
-        "officialSourcesReachable": 5
+        "officialSourcesChecked": 8,
+        "officialSourcesReachable": 8
       },
       "discovery": {
         "query": "K-일러스트레이션페어 서울 2028",
@@ -3165,10 +3184,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=K-%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4%20%EC%84%9C%EC%9A%B8%202027",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=K-%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4%20%EC%84%9C%EC%9A%B8%202028",
@@ -3180,6 +3198,24 @@
           "url": "https://search.daum.net/search?q=K-%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4%20%EC%84%9C%EC%9A%B8%202028",
           "status": "ok",
           "kind": "search",
+          "attempts": 1
+        },
+        {
+          "url": "http://k-illustrationfair.com/",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "http://www.k-illustrationfair.com/22/260",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://k-illustrationfair.com/22/268",
+          "status": "ok",
+          "kind": "official",
           "attempts": 1
         }
       ]
@@ -3226,9 +3262,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%83%80%20%ED%8E%98%EC%8A%A4%2015",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%83%80%20%ED%8E%98%EC%8A%A4%2017",
@@ -3592,9 +3629,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Bologna%20Licensing%20Trade%20Fair%20%2F%20Kids%202027",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Bologna%20Licensing%20Trade%20Fair%20%2F%20Kids%202028",
@@ -4304,10 +4342,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2027%20ACE%20Fair",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=ACE%20Fair%202028",
@@ -4365,10 +4402,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Brand%20Licensing%20Europe%202028",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=Brand%20Licensing%20Europe%202028",
@@ -4420,17 +4456,15 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2027%20%EC%9D%B8%EC%B2%9C%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%B8%EC%B2%9C%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=%EC%9D%B8%EC%B2%9C%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
@@ -4482,10 +4516,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2027%20%EC%84%9C%EC%9A%B8%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20%ED%95%98%EB%B0%98%EA%B8%B0",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%84%9C%EC%9A%B8%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
@@ -4512,8 +4545,8 @@
       "verification": {
         "status": "auto-recheck",
         "reason": "date-not-confirmed",
-        "officialSourcesChecked": 7,
-        "officialSourcesReachable": 5
+        "officialSourcesChecked": 8,
+        "officialSourcesReachable": 6
       },
       "discovery": {
         "query": "경기국제웹툰페어 2027",
@@ -4559,7 +4592,7 @@
           "url": "https://www.kintex.com/",
           "status": "ok",
           "kind": "official",
-          "attempts": 1
+          "attempts": 2
         },
         {
           "url": "https://www.akei.or.kr/",
@@ -4569,10 +4602,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2026%20%EA%B2%BD%EA%B8%B0%EA%B5%AD%EC%A0%9C%EC%9B%B9%ED%88%B0%ED%8E%98%EC%96%B4",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EA%B2%BD%EA%B8%B0%EA%B5%AD%EC%A0%9C%EC%9B%B9%ED%88%B0%ED%8E%98%EC%96%B4%202027",
@@ -4584,6 +4616,12 @@
           "url": "https://search.daum.net/search?q=%EA%B2%BD%EA%B8%B0%EA%B5%AD%EC%A0%9C%EC%9B%B9%ED%88%B0%ED%8E%98%EC%96%B4%202027",
           "status": "ok",
           "kind": "search",
+          "attempts": 1
+        },
+        {
+          "url": "https://www.gcon.or.kr/ggwebtoonfair/index.html",
+          "status": "ok",
+          "kind": "official",
           "attempts": 1
         }
       ]
