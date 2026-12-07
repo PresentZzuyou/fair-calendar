@@ -324,7 +324,7 @@
     "organizer": "코믹월드",
     "description": "동인 창작물, 캐릭터 굿즈, 코스프레와 무대 프로그램을 만나는 서브컬처 행사입니다.",
     "source": "https://comicw.net/",
-    "verifiedAt": "2026-12-02"
+    "verifiedAt": "2026-12-07"
   },
   {
     "id": 11,
@@ -1704,6 +1704,31 @@
     "scheduledMonth": "2027-07"
   },
   {
+    "id": 68,
+    "title": "AGF Korea 2027",
+    "short": "AGF Korea",
+    "start": "",
+    "end": "",
+    "venue": "공식 발표 예정",
+    "area": "지역 미정",
+    "category": "캐릭터",
+    "color": "#f8d55c",
+    "text": "#111315",
+    "icon": "●",
+    "fee": "공식 발표 예정",
+    "organizer": "AGF Korea 조직위원회",
+    "description": "애니메이션·게임·버추얼 콘텐츠를 소개하는 AGF 페스타입니다.",
+    "source": "https://agfkorea.com/",
+    "crawlSources": [
+      "https://agfkorea.com/"
+    ],
+    "annual": true,
+    "seriesKey": "agf-korea",
+    "verifiedAt": "2026-12-07",
+    "discoveryQuery": "Anime X Game Festival",
+    "scheduledYear": 2027
+  },
+  {
     "id": 49,
     "title": "K-콘텐츠 바이브 in 베트남",
     "short": "K-콘텐츠 바이브",
@@ -1734,30 +1759,5 @@
     "seriesKey": "k-content-vibe-vietnam",
     "variableVenue": true,
     "verifiedAt": "2026-11-23"
-  },
-  {
-    "id": 68,
-    "title": "AGF Korea 2027",
-    "short": "AGF Korea",
-    "start": "",
-    "end": "",
-    "venue": "공식 발표 예정",
-    "area": "지역 미정",
-    "category": "캐릭터",
-    "color": "#f8d55c",
-    "text": "#111315",
-    "icon": "●",
-    "fee": "공식 발표 예정",
-    "organizer": "AGF Korea 조직위원회",
-    "description": "애니메이션·게임·버추얼 콘텐츠를 소개하는 AGF 페스타입니다.",
-    "source": "https://agfkorea.com/",
-    "crawlSources": [
-      "https://agfkorea.com/"
-    ],
-    "annual": true,
-    "seriesKey": "agf-korea",
-    "verifiedAt": "2026-12-07",
-    "discoveryQuery": "Anime X Game Festival",
-    "scheduledYear": 2027
   }
 ]
