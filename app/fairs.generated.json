@@ -384,7 +384,7 @@
     "organizer": "스타라이크",
     "description": "창작 서적, 일러스트, 팬시 굿즈, 코스프레와 서브컬처 무대가 함께하는 행사입니다.",
     "source": "https://illustar.net/",
-    "verifiedAt": "2026-08-16",
+    "verifiedAt": "2026-12-07",
     "verificationSources": [
       "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6051&menuCd=DOM_000000204012000000",
       "https://illustar.net/performance-list/LqANbYAp"
@@ -523,7 +523,7 @@
     "organizer": "코믹월드",
     "description": "일러스트와 동인 창작물, 굿즈, 코스프레 프로그램을 소개하는 코믹월드 정기 행사입니다.",
     "source": "https://comicw.net/shop/item.php?it_id=1775781353",
-    "verifiedAt": "2026-12-06"
+    "verifiedAt": "2026-12-07"
   },
   {
     "id": 19,
@@ -597,7 +597,7 @@
     "organizer": "코믹월드",
     "description": "울산에서 열리는 코믹월드 정기 동인·일러스트·캐릭터 굿즈 행사입니다.",
     "source": "https://comicw.net/g/pre.php?ca=20",
-    "verifiedAt": "2026-11-03"
+    "verifiedAt": "2026-12-07"
   },
   {
     "id": 22,
@@ -861,7 +861,7 @@
     "annual": true,
     "seriesKey": "anime-festival-asia",
     "variableVenue": true,
-    "verifiedAt": "2026-11-24",
+    "verifiedAt": "2026-12-07",
     "verificationSources": [
       "https://www.suntecsingapore.com/visit-events/anime-festival-asia-afa-26-japan-pop-culture-now",
       "https://www1.ticketmaster.sg/activity/detail/26sg_afasingapore"
@@ -891,7 +891,7 @@
     ],
     "annual": true,
     "seriesKey": "world-webtoon-festival",
-    "verifiedAt": "2026-11-23"
+    "verifiedAt": "2026-12-07"
   },
   {
     "id": 31,
@@ -1087,7 +1087,7 @@
     ],
     "annual": true,
     "seriesKey": "k-illustration-fair-seoul",
-    "verifiedAt": "2026-11-30"
+    "verifiedAt": "2026-12-07"
   },
   {
     "id": 34,
@@ -1185,7 +1185,7 @@
     ],
     "annual": true,
     "seriesKey": "illustration-korea-daegu",
-    "verifiedAt": "2026-12-03"
+    "verifiedAt": "2026-12-07"
   },
   {
     "id": 62,
@@ -1401,7 +1401,7 @@
     "annual": true,
     "seriesKey": "designercon-pasadena",
     "variableVenue": true,
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-07",
     "verificationSources": [
       "https://docs.google.com/forms/d/e/1FAIpQLSevwvxCOTD15eQgOdcWvwpPS6vQ-r3vZOGaRY7AFOD2MIJ3cw/viewform"
     ]
@@ -1517,7 +1517,7 @@
     ],
     "annual": true,
     "seriesKey": "k-illustration-fair-busan",
-    "verifiedAt": "2026-12-06"
+    "verifiedAt": "2026-12-07"
   },
   {
     "id": 45,
