@@ -30,6 +30,13 @@ const extractDateRanges=text=>{
   const startMonth=months[match[2].toLowerCase()],endMonth=months[match[4].toLowerCase()];
   if(startMonth&&endMonth&&startMonth<endMonth)add(match[5],startMonth,match[1],null,endMonth,match[3]);
  }
+ for(const match of text.matchAll(/(20\d{2})년\s*(\d{1,2})월\s*(\d{1,2})일(?:\([^)]{1,5}\))?\s*[-~～–—]\s*(?:(\d{1,2})월\s*)?(\d{1,2})일/g)){
+  add(match[1],match[2],match[3],null,match[4],match[5]);
+ }
+ for(const match of text.matchAll(/(\d{1,2})\s+to\s+(\d{1,2})\s+([a-z]{3,9})\s+(20\d{2})/gi)){
+  const month=months[match[3].toLowerCase()];
+  if(month)add(match[4],month,match[1],null,null,match[2]);
+ }
  return [...new Map(found.map(item=>[`${item.start}|${item.end}`,item])).values()];
 };
 const linksFrom=(html,base)=>[...html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)].flatMap(match=>{try{const url=new URL(match[1].replaceAll("&amp;","&"),base).href,label=strip(match[2]);return /^https?:/.test(url)&&label?[{url,label}]:[]}catch{return[]}});
@@ -102,6 +109,35 @@ const fetchSources = async (fair, plan) => {
  const details = await Promise.all(detailUrls.slice(0, 5).map(url => inspectSource(url)));
  return [...checks, ...details];
 };
+const confirmsSchedule = (page, fair, titles) => page.status === "ok" &&
+ titles.some(title => normalize(page.text).includes(normalize(title))) &&
+ extractDateRanges(page.text).some(date => date.start === fair.start && date.end === fair.end);
+
+async function searchRegisteredSchedule(fair, checks) {
+ const titles = [fair.title, ...(fair.verificationTitles || [])];
+ const year = fair.start.slice(0, 4);
+ const name = titles.at(-1);
+ const query = [name, name.includes(year) ? "" : year, fair.venue].filter(Boolean).join(" ");
+ const encoded = encodeURIComponent(query);
+ const searches = await Promise.all([
+  `https://search.naver.com/search.naver?where=nexearch&query=${encoded}`,
+  `https://search.daum.net/search?q=${encoded}`,
+ ].map(inspectSource));
+ const alternatives = fair.verificationSources || [];
+ const trustedOrigins = new Set(officialDiscoveryUrls(fair).map(url => new URL(url).origin));
+ const alreadyChecked = new Set(checks.map(check => check.url));
+ const links = searches.filter(check => check.status === "ok").flatMap(check => check.links)
+  .filter(({url, label}) => {
+   const parsed = new URL(url);
+   return (trustedOrigins.has(parsed.origin) || alternatives.includes(url)) && !parsed.username && !parsed.password &&
+    titles.some(title => normalize(label).includes(normalize(title)));
+  }).map(link => link.url);
+ const urls = [...new Set([...alternatives, ...links])].filter(url => !alreadyChecked.has(url));
+ const pages = await Promise.all(urls.slice(0, 5).map(inspectSource));
+ const verified = pages.find(page => confirmsSchedule(page, fair, titles));
+ return {query, status: verified ? "verified" : "unresolved", source: verified?.url, checks: [...searches, ...pages]};
+}
+
 if(process.env.CRAWL_PLAN_ONLY==="1"){
  console.table(fairs.map(fair=>{const plan=discoveryPlan(fair);return{title:fair.title,series:plan.seriesKey,nextSearch:plan.query}}));
  process.exit(0);
@@ -116,18 +152,21 @@ for (const {fair} of registered) {
 const results = [], discovered = [];
 for (let offset = 0; offset < registered.length; offset += 6) {
  const batch = registered.slice(offset, offset + 6);
- const sourceChecks = await Promise.all(batch.map(({fair, plan}) => fetchSources(fair, plan)));
+ const sourceChecks = await Promise.all(batch.map(async ({fair, plan}) => {
+  const checks = await fetchSources(fair, plan);
+  const verified = fair.start && checks.some(page => page.kind === "official" && confirmsSchedule(page, fair, [fair.title]));
+  const fallback = fair.start && !verified ? await searchRegisteredSchedule(fair, checks) : null;
+  return {checks, verified, fallback};
+ }));
  for (const [index, {fair, plan}] of batch.entries()) {
   const key = `${normalize(fair.title)}|${fair.start}`;
-  const checks = sourceChecks[index];
+  const {checks, verified, fallback} = sourceChecks[index];
   const titleKeywords = [...new Set([fair.title, ...(fair.crawlKeywords || []), fair.short, discoveryName(fair)].filter(Boolean))];
   const officialTexts = checks.filter(check => check.status === "ok" && check.kind === "official").map(check => check.text);
   const titleFound = officialTexts.some(text => titleKeywords.some(keyword => normalize(text).includes(normalize(keyword))));
-  const dateFound = Boolean(fair.start) && officialTexts.some(text =>
-   normalize(text).includes(normalize(fair.title)) &&
-   extractDateRanges(text).some(date => date.start === fair.start && date.end === fair.end));
-  const reason = duplicateKeys.get(key) > 1 ? "duplicate" : !officialTexts.length ? "source-unreachable"
-   : !titleFound ? "title-not-found" : !dateFound ? "date-not-confirmed" : null;
+  const reason = duplicateKeys.get(key) > 1 ? "duplicate"
+   : verified || fallback?.source ? null
+   : !officialTexts.length ? "source-unreachable" : !titleFound ? "title-not-found" : "date-not-confirmed";
   const status = reason ? "auto-recheck" : "verified";
   if(status==="verified")fair.verifiedAt=checkedAt.slice(0,10);
   let discoveredEvent=null;
@@ -169,8 +208,8 @@ for (let offset = 0; offset < registered.length; offset += 6) {
     discovered.push(discoveredEvent);
    }
   }
-  const searchChecks=checks.filter(item=>item.kind==="search"),officialChecks=checks.filter(item=>item.kind==="official"),searchReachable=searchChecks.some(item=>item.status==="ok"),officialReachable=officialChecks.some(item=>item.status==="ok"),discoveryStatus=discoveredEvent?"found":"needs-review";
-  results.push({id:fair.id,title:fair.title,seriesKey:plan.seriesKey,status,...(reason?{reason,nextCheck:"next scheduled run"}:{}),source:fair.source,verification:{status,...(reason?{reason}:{}),officialSourcesChecked:officialChecks.length,officialSourcesReachable:officialChecks.filter(item=>item.status==="ok").length},discovery:{query:plan.query,url:plan.url,status:discoveryStatus,searchStatus:searchReachable?"reachable":searchChecks.length?"blocked":"not-configured",officialFallbackStatus:officialReachable?"checked":"blocked",...(discoveredEvent?{event:discoveredEvent}:{})},sourceChecks:checks.map(({url,status,kind,attempts,error})=>({url,status,kind,attempts,...(error?{error}: {})}))});
+  const allChecks=[...checks,...(fallback?.checks || [])],searchChecks=checks.filter(item=>item.kind==="search"),officialChecks=allChecks.filter(item=>item.kind==="official"),searchReachable=searchChecks.some(item=>item.status==="ok"),officialReachable=officialChecks.some(item=>item.status==="ok"),discoveryStatus=discoveredEvent?"found":"needs-review";
+  results.push({id:fair.id,title:fair.title,seriesKey:plan.seriesKey,status,...(reason?{reason,nextCheck:"next scheduled run"}:{}),source:fair.source,verification:{status,...(fallback?{fallback:{query:fallback.query,status:fallback.status,source:fallback.source}}:{}),...(reason?{reason}:{}),officialSourcesChecked:officialChecks.length,officialSourcesReachable:officialChecks.filter(item=>item.status==="ok").length},discovery:{query:plan.query,url:plan.url,status:discoveryStatus,searchStatus:searchReachable?"reachable":searchChecks.length?"blocked":"not-configured",officialFallbackStatus:officialReachable?"checked":"blocked",...(discoveredEvent?{event:discoveredEvent}:{})},sourceChecks:allChecks.map(({url,status,kind,attempts,error})=>({url,status,kind,attempts,...(error?{error}: {})}))});
  }
 }
 fairs.sort((a,b)=>(a.start||"9999").localeCompare(b.start||"9999")||a.title.localeCompare(b.title,"ko"));
@@ -205,6 +244,11 @@ if (process.env.GITHUB_STEP_SUMMARY) {
   `등록 행사 ${coverage.checked}/${coverage.registered}건 점검 · 신규 ${discovered.length}건`,
   `재시도로 복구한 공식 출처 ${recovered.length}개 · 공식 출처에 접속하지 못한 행사 ${unavailable.length}건`,
   ...unavailable.map(result => `- ${result.title}`),
+  "", "### 대체 출처 검색",
+  ...results.filter(result => result.verification.fallback).map(result => {
+   const fallback = result.verification.fallback;
+   return `- ${result.title} · ${fallback.source ? "확인 · " + fallback.source : "미확인 · " + fallback.query}`;
+  }),
   "", "### 다음 회차 공식 일정 재확인", ...review.map(query => `- ${query}`),
   "", "### 회차 번호 공백", ...editionGaps.map(gap => `- ${gap.seriesKey} ${gap.start}~${gap.end}`),
   "", "### 등록 일정 재확인",

@@ -384,7 +384,14 @@
     "organizer": "스타라이크",
     "description": "창작 서적, 일러스트, 팬시 굿즈, 코스프레와 서브컬처 무대가 함께하는 행사입니다.",
     "source": "https://illustar.net/",
-    "verifiedAt": "2026-08-16"
+    "verifiedAt": "2026-08-16",
+    "verificationSources": [
+      "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6051&menuCd=DOM_000000204012000000",
+      "https://illustar.net/performance-list/LqANbYAp"
+    ],
+    "verificationTitles": [
+      "일러스타 페스 12"
+    ]
   },
   {
     "id": 14,
@@ -420,7 +427,12 @@
     "organizer": "한국국제전시",
     "description": "일러스트레이션과 디자인 상품, 창작 굿즈를 소개하는 전문 전시회입니다.",
     "source": "https://www.k-illustrationfair.com/",
-    "verifiedAt": "2026-08-16"
+    "verifiedAt": "2026-08-16",
+    "verificationSources": [
+      "https://www.k-illustrationfair.com/magok/page/71",
+      "https://www.k-illustrationfair.com/magok/72/21",
+      "https://front.maketicket.co.kr/ticket/GD2602839"
+    ]
   },
   {
     "id": 16,
@@ -603,7 +615,10 @@
     "organizer": "스타라이크",
     "description": "일러스트, 창작 굿즈, 코스프레와 서브컬처 콘텐츠를 함께 즐기는 종합 행사입니다.",
     "source": "https://illustar.net/",
-    "verifiedAt": "2026-08-16"
+    "verifiedAt": "2026-08-16",
+    "verificationSources": [
+      "https://www.youtube.com/watch?v=aEWSaw74mds"
+    ]
   },
   {
     "id": 23,
@@ -783,7 +798,10 @@
     "annual": true,
     "seriesKey": "designercon-las-vegas",
     "variableVenue": true,
-    "verifiedAt": "2026-09-07"
+    "verifiedAt": "2026-09-07",
+    "verificationSources": [
+      "https://dcon.eventround.com/events/3e029cb13f3b498aa6502f3debffe167"
+    ]
   },
   {
     "id": 29,
@@ -843,7 +861,14 @@
     "annual": true,
     "seriesKey": "anime-festival-asia",
     "variableVenue": true,
-    "verifiedAt": "2026-11-24"
+    "verifiedAt": "2026-11-24",
+    "verificationSources": [
+      "https://www.suntecsingapore.com/visit-events/anime-festival-asia-afa-26-japan-pop-culture-now",
+      "https://www1.ticketmaster.sg/activity/detail/26sg_afasingapore"
+    ],
+    "verificationTitles": [
+      "Anime Festival Asia (AFA 26)"
+    ]
   },
   {
     "id": 54,
@@ -1376,7 +1401,10 @@
     "annual": true,
     "seriesKey": "designercon-pasadena",
     "variableVenue": true,
-    "verifiedAt": "2026-11-23"
+    "verifiedAt": "2026-11-23",
+    "verificationSources": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSevwvxCOTD15eQgOdcWvwpPS6vQ-r3vZOGaRY7AFOD2MIJ3cw/viewform"
+    ]
   },
   {
     "id": 41,
