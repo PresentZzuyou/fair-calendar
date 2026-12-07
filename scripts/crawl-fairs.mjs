@@ -109,9 +109,19 @@ const fetchSources = async (fair, plan) => {
  const details = await Promise.all(detailUrls.slice(0, 5).map(url => inspectSource(url)));
  return [...checks, ...details];
 };
-const confirmsSchedule = (page, fair, titles) => page.status === "ok" &&
- titles.some(title => normalize(page.text).includes(normalize(title))) &&
- extractDateRanges(page.text).some(date => date.start === fair.start && date.end === fair.end);
+function checkSchedule(page, fair, titles) {
+ if (page.status !== "ok") return {url: page.url, status: "source-unreachable", error: page.error};
+ if (!titles.some(title => normalize(page.text).includes(normalize(title)))) {
+  return {url: page.url, status: "title-not-found"};
+ }
+ const dates = extractDateRanges(page.text);
+ if (dates.some(date => date.start === fair.start && date.end === fair.end)) {
+  return {url: page.url, status: "verified"};
+ }
+ return dates.length === 1
+  ? {url: page.url, status: "date-conflict", ...dates[0]}
+  : {url: page.url, status: dates.length ? "ambiguous-dates" : "date-not-confirmed"};
+}
 
 async function searchRegisteredSchedule(fair, checks) {
  const titles = [fair.title, ...(fair.verificationTitles || [])];
@@ -134,8 +144,7 @@ async function searchRegisteredSchedule(fair, checks) {
   }).map(link => link.url);
  const urls = [...new Set([...alternatives, ...links])].filter(url => !alreadyChecked.has(url));
  const pages = await Promise.all(urls.slice(0, 5).map(inspectSource));
- const verified = pages.find(page => confirmsSchedule(page, fair, titles));
- return {query, status: verified ? "verified" : "unresolved", source: verified?.url, checks: [...searches, ...pages]};
+ return {query, checks: [...searches, ...pages]};
 }
 
 if(process.env.CRAWL_PLAN_ONLY==="1"){
@@ -154,19 +163,28 @@ for (let offset = 0; offset < registered.length; offset += 6) {
  const batch = registered.slice(offset, offset + 6);
  const sourceChecks = await Promise.all(batch.map(async ({fair, plan}) => {
   const checks = await fetchSources(fair, plan);
-  const verified = fair.start && checks.some(page => page.kind === "official" && confirmsSchedule(page, fair, [fair.title]));
-  const fallback = fair.start && !verified ? await searchRegisteredSchedule(fair, checks) : null;
-  return {checks, verified, fallback};
+  const titles = [fair.title, ...(fair.verificationTitles || [])];
+  const assess = pages => pages.filter(page => page.kind === "official").map(page => checkSchedule(page, fair, titles));
+  const primary = fair.start ? assess(checks) : [];
+  const needsSearch = fair.start && (!primary.some(check => check.status === "verified") ||
+   primary.some(check => check.status === "date-conflict"));
+  const fallback = needsSearch ? await searchRegisteredSchedule(fair, checks) : null;
+  const evidence = [...primary, ...assess(fallback?.checks || [])];
+  return {checks, evidence, fallback};
  }));
  for (const [index, {fair, plan}] of batch.entries()) {
   const key = `${normalize(fair.title)}|${fair.start}`;
-  const {checks, verified, fallback} = sourceChecks[index];
-  const titleKeywords = [...new Set([fair.title, ...(fair.crawlKeywords || []), fair.short, discoveryName(fair)].filter(Boolean))];
-  const officialTexts = checks.filter(check => check.status === "ok" && check.kind === "official").map(check => check.text);
-  const titleFound = officialTexts.some(text => titleKeywords.some(keyword => normalize(text).includes(normalize(keyword))));
+  const {checks, evidence, fallback} = sourceChecks[index];
+  const confirmed = evidence.find(check => check.status === "verified");
+  const conflicts = evidence.filter(check => check.status === "date-conflict");
   const reason = duplicateKeys.get(key) > 1 ? "duplicate"
-   : verified || fallback?.source ? null
-   : !officialTexts.length ? "source-unreachable" : !titleFound ? "title-not-found" : "date-not-confirmed";
+   : conflicts.length ? "date-conflict"
+   : confirmed ? null
+   : !fair.start ? "awaiting-announcement"
+   : evidence.some(check => check.status === "ambiguous-dates") ? "ambiguous-dates"
+   : evidence.some(check => check.status === "date-not-confirmed") ? "date-not-confirmed"
+   : evidence.some(check => check.status === "title-not-found") ? "title-not-found"
+   : "source-unreachable";
   const status = reason ? "auto-recheck" : "verified";
   if(status==="verified")fair.verifiedAt=checkedAt.slice(0,10);
   let discoveredEvent=null;
@@ -209,7 +227,7 @@ for (let offset = 0; offset < registered.length; offset += 6) {
    }
   }
   const allChecks=[...checks,...(fallback?.checks || [])],searchChecks=checks.filter(item=>item.kind==="search"),officialChecks=allChecks.filter(item=>item.kind==="official"),searchReachable=searchChecks.some(item=>item.status==="ok"),officialReachable=officialChecks.some(item=>item.status==="ok"),discoveryStatus=discoveredEvent?"found":"needs-review";
-  results.push({id:fair.id,title:fair.title,seriesKey:plan.seriesKey,status,...(reason?{reason,nextCheck:"next scheduled run"}:{}),source:fair.source,verification:{status,...(fallback?{fallback:{query:fallback.query,status:fallback.status,source:fallback.source}}:{}),...(reason?{reason}:{}),officialSourcesChecked:officialChecks.length,officialSourcesReachable:officialChecks.filter(item=>item.status==="ok").length},discovery:{query:plan.query,url:plan.url,status:discoveryStatus,searchStatus:searchReachable?"reachable":searchChecks.length?"blocked":"not-configured",officialFallbackStatus:officialReachable?"checked":"blocked",...(discoveredEvent?{event:discoveredEvent}:{})},sourceChecks:allChecks.map(({url,status,kind,attempts,error})=>({url,status,kind,attempts,...(error?{error}: {})}))});
+  results.push({id:fair.id,title:fair.title,seriesKey:plan.seriesKey,status,...(reason?{reason,nextCheck:"next scheduled run"}:{}),source:fair.source,verification:{status,evidence,...(fallback?{fallback:{query:fallback.query,status:status==="verified"?"verified":"unresolved",source:status==="verified"?confirmed.url:undefined}}:{}),...(reason?{reason}:{}),officialSourcesChecked:officialChecks.length,officialSourcesReachable:officialChecks.filter(item=>item.status==="ok").length},discovery:{query:plan.query,url:plan.url,status:discoveryStatus,searchStatus:searchReachable?"reachable":searchChecks.length?"blocked":"not-configured",officialFallbackStatus:officialReachable?"checked":"blocked",...(discoveredEvent?{event:discoveredEvent}:{})},sourceChecks:allChecks.map(({url,status,kind,attempts,error})=>({url,status,kind,attempts,...(error?{error}: {})}))});
  }
 }
 fairs.sort((a,b)=>(a.start||"9999").localeCompare(b.start||"9999")||a.title.localeCompare(b.title,"ko"));
@@ -236,7 +254,16 @@ const officialSources = new Map(results.flatMap(result => result.sourceChecks)
  .filter(check => check.kind === "official").map(check => [check.url, check]));
 const recovered = [...officialSources.values()].filter(check => check.status === "ok" && check.attempts > 1);
 const unavailable = results.filter(result => result.verification.officialSourcesReachable === 0);
-const coverage = {registered: registered.length, checked: results.length, review, editionGaps};
+const today = new Intl.DateTimeFormat("sv-SE", {timeZone: "Asia/Seoul"}).format(new Date(checkedAt));
+const manualReview = results.flatMap(result => {
+ const fair = fairs.find(item => item.id === result.id);
+ if (!result.reason || !fair.start || (fair.end || fair.start) < today) return [];
+ return [{
+  title: result.title, reason: result.reason, start: fair.start, end: fair.end, source: result.source,
+  evidence: result.verification.evidence,
+ }];
+});
+const coverage = {registered: registered.length, checked: results.length, review, editionGaps, manualReview};
 if (coverage.checked !== coverage.registered) throw new Error("Incomplete fair audit");
 if (process.env.GITHUB_STEP_SUMMARY) {
  const lines = [
@@ -251,8 +278,11 @@ if (process.env.GITHUB_STEP_SUMMARY) {
   }),
   "", "### 다음 회차 공식 일정 재확인", ...review.map(query => `- ${query}`),
   "", "### 회차 번호 공백", ...editionGaps.map(gap => `- ${gap.seriesKey} ${gap.start}~${gap.end}`),
-  "", "### 등록 일정 재확인",
-  ...results.filter(result => result.reason).map(result => `- ${result.title} (${result.reason})`),
+  "", "### 검토가 필요한 예정 행사",
+  ...manualReview.map(item => `- ${item.title} · ${item.reason} · 등록 ${item.start}~${item.end}`),
+  ...manualReview.flatMap(item => item.evidence.filter(check => check.status === "date-conflict")
+   .map(check => `  - ${check.start}~${check.end} · ${check.url}`)),
+
  ];
  await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
 }
