@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-07T10:42:31.414Z",
-  "runId": "47802632793",
+  "checkedAt": "2026-12-07T12:23:49.307Z",
+  "runId": "47819443481",
   "runAttempt": "1",
   "summary": {
     "verification": {
-      "verified": 29,
-      "auto-recheck": 38
+      "verified": 24,
+      "auto-recheck": 43
     },
     "discovery": {
       "needs-review": 67
@@ -54,7 +54,391 @@
       "경기국제웹툰페어 2027",
       "K-콘텐츠 바이브 2026"
     ],
-    "editionGaps": []
+    "editionGaps": [],
+    "manualReview": [
+      {
+        "title": "코믹월드 341 일산",
+        "reason": "date-not-confirmed",
+        "start": "2027-01-09",
+        "end": "2027-01-10",
+        "source": "https://comicw.net/d/booth.php",
+        "evidence": [
+          {
+            "url": "https://comicw.net/d/booth.php",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/d/mypageagree.php?f=341",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/shop/1794361687",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/shop/list.php?ca_id=30",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/shop/item.php?it_id=1794361687",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/shop/",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/free/18032",
+            "status": "date-not-confirmed"
+          }
+        ]
+      },
+      {
+        "title": "일러스타 페스 15",
+        "reason": "title-not-found",
+        "start": "2027-02-13",
+        "end": "2027-02-14",
+        "source": "https://starlike.kr/newsroom/illustar-fes-next",
+        "evidence": [
+          {
+            "url": "https://starlike.kr/newsroom/illustar-fes-next",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustar.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://starlike.kr/",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "코믹월드 343 울산",
+        "reason": "title-not-found",
+        "start": "2027-02-13",
+        "end": "2027-02-14",
+        "source": "https://comicw.net/free/9651",
+        "evidence": [
+          {
+            "url": "https://comicw.net/free/9651",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/g/pre.php?ca=20",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "2027 대구 일러스트코리아",
+        "reason": "date-not-confirmed",
+        "start": "2027-02-26",
+        "end": "2027-02-28",
+        "source": "https://illustrationkorea.co.kr/",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/exco/visitors/guide/",
+            "status": "date-not-confirmed"
+          }
+        ]
+      },
+      {
+        "title": "코믹월드 344 수원",
+        "reason": "title-not-found",
+        "start": "2027-03-20",
+        "end": "2027-03-21",
+        "source": "https://comicw.net/e/344",
+        "evidence": [
+          {
+            "url": "https://comicw.net/e/344",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/342",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "Bologna Licensing Trade Fair / Kids 2027",
+        "reason": "title-not-found",
+        "start": "2027-04-05",
+        "end": "2027-04-08",
+        "source": "https://www.bolognachildrensbookfair.com/en/about/bologna-licensing-trade-fair/10822.html",
+        "evidence": [
+          {
+            "url": "https://www.bolognachildrensbookfair.com/en/about/bologna-licensing-trade-fair/10822.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.bolognachildrensbookfair.com/",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "2027 수원 일러스트코리아",
+        "reason": "title-not-found",
+        "start": "2027-04-23",
+        "end": "2027-04-25",
+        "source": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/suwon/media/notice/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "홍콩 국제 라이선싱쇼 2027",
+        "reason": "title-not-found",
+        "start": "2027-04-27",
+        "end": "2027-04-29",
+        "source": "https://www.investhk.gov.hk/en/events/hong-kong-international-licensing-show-and-asian-licensing-conference-2027/",
+        "evidence": [
+          {
+            "url": "https://www.investhk.gov.hk/en/events/hong-kong-international-licensing-show-and-asian-licensing-conference-2027/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/event/hklicensingshow/en/events-at-a-glance",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/event/hklicensingshow/en/programme",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/event/hklicensingshow/en",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://partnernet.hktb.com/middleeast/en/destination/events_festivals/index.html?eventID=90062",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          },
+          {
+            "url": "https://www.investhk.gov.hk/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://partnernet.hktb.com/",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          }
+        ]
+      },
+      {
+        "title": "일러스타 페스 16",
+        "reason": "title-not-found",
+        "start": "2027-05-15",
+        "end": "2027-05-16",
+        "source": "https://starlike.kr/newsroom/illustar-fes-next",
+        "evidence": [
+          {
+            "url": "https://starlike.kr/newsroom/illustar-fes-next",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustar.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://starlike.kr/",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "Licensing Expo 2027 라스베이거스",
+        "reason": "title-not-found",
+        "start": "2027-05-25",
+        "end": "2027-05-27",
+        "source": "https://www.licensingexpo.com/en/home.html?id=10151",
+        "evidence": [
+          {
+            "url": "https://www.licensingexpo.com/en/home.html?id=10151",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.licensingexpo.com/en/home.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://licensinginternational.org/events/li-lounge-at-licensing-expo/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.licensingexpo.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://licensinginternational.org/",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "2027 서울 일러스트코리아 상반기",
+        "reason": "title-not-found",
+        "start": "2027-06-04",
+        "end": "2027-06-06",
+        "source": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/at/media/notice/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "Licensing Japan 2027",
+        "reason": "title-not-found",
+        "start": "2027-06-23",
+        "end": "2027-06-25",
+        "source": "https://www.content-tokyo.jp/hub/ja-jp/visit/lj.html",
+        "evidence": [
+          {
+            "url": "https://www.content-tokyo.jp/hub/ja-jp/visit/lj.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.content-tokyo.jp/hub/ja-jp/about.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.content-tokyo.jp/",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "Licensing Expo Shanghai 2027",
+        "reason": "title-not-found",
+        "start": "2027-07-14",
+        "end": "2027-07-16",
+        "source": "https://www.licensingexpochina.com/show/about",
+        "evidence": [
+          {
+            "url": "https://www.licensingexpochina.com/show/about",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.licensingexpochina.com/",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "Brand Licensing Europe 2027",
+        "reason": "date-not-confirmed",
+        "start": "2027-09-28",
+        "end": "2027-09-30",
+        "source": "https://www.brandlicensing.eu/",
+        "evidence": [
+          {
+            "url": "https://www.brandlicensing.eu/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.brandlicensing.eu/attend/register-interest/",
+            "status": "date-not-confirmed"
+          }
+        ]
+      },
+      {
+        "title": "2027 인천 일러스트코리아",
+        "reason": "date-not-confirmed",
+        "start": "2027-10-29",
+        "end": "2027-10-31",
+        "source": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/incheon/",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          }
+        ]
+      },
+      {
+        "title": "2027 서울 일러스트코리아 하반기",
+        "reason": "title-not-found",
+        "start": "2027-12-10",
+        "end": "2027-12-12",
+        "source": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/at/media/notice/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          }
+        ]
+      }
+    ]
   },
   "discovered": [],
   "results": [
@@ -66,6 +450,36 @@
       "source": "https://www.coex.co.kr/exhibitions/k-일러스트레이션페어-서울-2026/",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://www.coex.co.kr/exhibitions/k-일러스트레이션페어-서울-2026/",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/index.php",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://k-illustrationfair.com/page/51",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/event/full-schedules/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://k-illustrationfair.com/",
+            "status": "title-not-found"
+          }
+        ],
         "officialSourcesChecked": 7,
         "officialSourcesReachable": 7
       },
@@ -146,16 +560,30 @@
       "title": "2026 대구 일러스트코리아",
       "seriesKey": "illustration-korea-daegu",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://illustrationkorea.co.kr/exco/portfolio-items/magazine_detail90/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/exco/portfolio-items/magazine_detail90/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=214",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "2026 대구 일러스트코리아 엑스코",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -228,6 +656,24 @@
       "source": "https://www.coex.co.kr/exhibitions/2026-서울-일러스트코리아/",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://www.coex.co.kr/exhibitions/2026-서울-일러스트코리아/",
+            "status": "verified"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/event/full-schedules/",
+            "status": "title-not-found"
+          }
+        ],
         "officialSourcesChecked": 4,
         "officialSourcesReachable": 4
       },
@@ -290,16 +736,42 @@
       "title": "홍콩 국제 라이선싱쇼 2026",
       "seriesKey": "hong-kong-international-licensing-show",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://mediaroom.hktdc.com/en/pressrelease/detail/20962/Hong%20Kong%20International%20Licensing%20Show%20and%20Asian%20Licensing%20Conference%20conclude%20successfully",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://mediaroom.hktdc.com/en/pressrelease/detail/20962/Hong%20Kong%20International%20Licensing%20Show%20and%20Asian%20Licensing%20Conference%20conclude%20successfully",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/event/hklicensingshow/en/events-at-a-glance",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/event/hklicensingshow/en/programme",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/event/hklicensingshow/en",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://mediaroom.hktdc.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "홍콩 국제 라이선싱쇼 2026 홍콩 컨벤션 전시센터(HKCEC)",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 6,
         "officialSourcesReachable": 6
       },
@@ -387,16 +859,52 @@
       "title": "제8회 어르니마켓",
       "seriesKey": "eorni-market",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=157624&menuNo=200008",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=157624&menuNo=200008",
+            "status": "source-unreachable",
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "url": "https://blog.naver.com/vuilder",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://rss.blog.naver.com/vuilder.xml",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.instagram.com/toy_jjurus/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://culture.seoul.go.kr/",
+            "status": "source-unreachable",
+            "error": "The operation was aborted due to timeout"
+          },
+          {
+            "url": "https://blog.naver.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://rss.blog.naver.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.instagram.com/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "제8회 어르니마켓 2026 커먼그라운드 야외광장",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 8,
         "officialSourcesReachable": 6
       },
@@ -505,16 +1013,38 @@
       "title": "Licensing Expo 2026 라스베이거스",
       "seriesKey": "licensing-expo-las-vegas",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://www.licensingexpo.com/en/home.html?id=10151",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.licensingexpo.com/en/home.html?id=10151",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.licensingexpo.com/en/home.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://licensinginternational.org/events/li-lounge-at-licensing-expo/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.licensingexpo.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://licensinginternational.org/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "Licensing Expo 2026 라스베이거스 Mandalay Bay Convention Center, Las Vegas",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 5,
         "officialSourcesReachable": 5
       },
@@ -578,10 +1108,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Licensing%20Expo%202026%20%EB%9D%BC%EC%8A%A4%EB%B2%A0%EC%9D%B4%EA%B1%B0%EC%8A%A4%20Mandalay%20Bay%20Convention%20Center%2C%20Las%20Vegas",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=Licensing%20Expo%202026%20%EB%9D%BC%EC%8A%A4%EB%B2%A0%EC%9D%B4%EA%B1%B0%EC%8A%A4%20Mandalay%20Bay%20Convention%20Center%2C%20Las%20Vegas",
@@ -596,16 +1125,30 @@
       "title": "2026 수원 일러스트코리아 상반기",
       "seriesKey": "illustration-korea-suwon",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://illustrationkorea.co.kr/exco/portfolio-items/magazine_detail90/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/exco/portfolio-items/magazine_detail90/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=214",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "2026 수원 일러스트코리아 상반기 수원메쎄",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -637,9 +1180,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2026%20%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20%EC%83%81%EB%B0%98%EA%B8%B0",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
@@ -656,9 +1200,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2026%20%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20%EC%83%81%EB%B0%98%EA%B8%B0%20%EC%88%98%EC%9B%90%EB%A9%94%EC%8E%84",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=2026%20%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20%EC%83%81%EB%B0%98%EA%B8%B0%20%EC%88%98%EC%9B%90%EB%A9%94%EC%8E%84",
@@ -673,16 +1218,26 @@
       "title": "부산콘텐츠마켓 BCM 2026",
       "seriesKey": "busan-contents-market",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://ibcm.tv/bcm/intro/BcmIntro.do?_idxn=121",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://ibcm.tv/bcm/intro/BcmIntro.do?_idxn=121",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://ibcm.tv/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "부산콘텐츠마켓 BCM 2026 벡스코 제1전시장 3홀",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 2,
         "officialSourcesReachable": 2
       },
@@ -744,16 +1299,34 @@
       "title": "Licensing Japan 2026",
       "seriesKey": "licensing-japan",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://www.content-tokyo.jp/hub/ja-jp/visit/character.html",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.content-tokyo.jp/hub/ja-jp/visit/character.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.content-tokyo.jp/hub/ja-jp/visit/lj.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.content-tokyo.jp/hub/ja-jp/about.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.content-tokyo.jp/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "Licensing Japan 2026 도쿄 빅사이트",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 4,
         "officialSourcesReachable": 4
       },
@@ -826,16 +1399,26 @@
       "title": "Licensing Expo Shanghai 2026",
       "seriesKey": "licensing-expo-shanghai",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://en.licensingexpochina.com/show/about/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://en.licensingexpochina.com/show/about/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://en.licensingexpochina.com/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "Licensing Expo Shanghai 2026 National Exhibition and Convention Center, Shanghai",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 2,
         "officialSourcesReachable": 2
       },
@@ -899,8 +1482,59 @@
       "source": "https://www.coex.co.kr/exhibitions/캐릭터-라이선싱-페어-2026/",
       "verification": {
         "status": "verified",
-        "officialSourcesChecked": 7,
-        "officialSourcesReachable": 6
+        "evidence": [
+          {
+            "url": "https://www.coex.co.kr/exhibitions/캐릭터-라이선싱-페어-2026/",
+            "status": "verified"
+          },
+          {
+            "url": "https://characterfair.kr/",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://welcon.kocca.kr/ko/event/schedule",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/event/full-schedules/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://welcon.kocca.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/exhibitions/%EC%BA%90%EB%A6%AD%ED%84%B0-%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8B%B1-%ED%8E%98%EC%96%B4-2027/",
+            "status": "source-unreachable",
+            "error": "HTTP 404"
+          },
+          {
+            "url": "https://characterfair.kr/?hl=ko",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://characterfair.kr/sub-01?hl=ko",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://www.coex.co.kr/exhibitions/%EC%BA%90%EB%A6%AD%ED%84%B0-%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8B%B1-%ED%8E%98%EC%96%B4-2026/",
+            "status": "verified"
+          },
+          {
+            "url": "https://welcon.kocca.kr/en/info/business/1958256",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://characterfair.kr/company-directories/5234?hl=ko",
+            "status": "date-not-confirmed"
+          }
+        ],
+        "officialSourcesChecked": 12,
+        "officialSourcesReachable": 11
       },
       "discovery": {
         "query": "캐릭터 라이선싱 페어 2027",
@@ -955,22 +1589,50 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BA%90%EB%A6%AD%ED%84%B0%20%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8B%B1%20%ED%8E%98%EC%96%B4%202026",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BA%90%EB%A6%AD%ED%84%B0%20%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8B%B1%20%ED%8E%98%EC%96%B4%202027",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=%EC%BA%90%EB%A6%AD%ED%84%B0%20%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8B%B1%20%ED%8E%98%EC%96%B4%202027",
           "status": "ok",
           "kind": "search",
+          "attempts": 1
+        },
+        {
+          "url": "https://characterfair.kr/?hl=ko",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://characterfair.kr/sub-01?hl=ko",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://www.coex.co.kr/exhibitions/%EC%BA%90%EB%A6%AD%ED%84%B0-%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8B%B1-%ED%8E%98%EC%96%B4-2026/",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://welcon.kocca.kr/en/info/business/1958256",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://characterfair.kr/company-directories/5234?hl=ko",
+          "status": "ok",
+          "kind": "official",
           "attempts": 1
         }
       ]
@@ -980,16 +1642,26 @@
       "title": "코믹월드 SUMMER 2026",
       "seriesKey": "comic-world",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://comicw.net/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "코믹월드 SUMMER 2026 킨텍스 제1전시장",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 2,
         "officialSourcesReachable": 2
       },
@@ -1053,16 +1725,26 @@
       "title": "K-일러스트레이션페어 부산 2026",
       "seriesKey": "k-illustration-fair-busan",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://www.k-illustrationfair.com/busan/page/31",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.k-illustrationfair.com/busan/page/31",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "K-일러스트레이션페어 부산 2026 벡스코 제2전시장 4홀",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 2,
         "officialSourcesReachable": 2
       },
@@ -1129,6 +1811,38 @@
       "source": "https://seoulillustrationfair.co.kr/",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://seoulillustrationfair.co.kr/",
+            "status": "source-unreachable",
+            "error": "fetch failed"
+          },
+          {
+            "url": "https://www.coex.co.kr/exhibitions/%EC%84%9C%EC%9A%B8%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4v-21-2/",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.akei.or.kr/bbs/board.php?bo_table=schedule&wr_id=104274",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.coex.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/event/full-schedules/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.akei.or.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/exhibitions/%EC%84%9C%EC%9A%B8%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4v-23/",
+            "status": "source-unreachable",
+            "error": "HTTP 404"
+          }
+        ],
         "officialSourcesChecked": 7,
         "officialSourcesReachable": 5
       },
@@ -1214,6 +1928,20 @@
       "source": "https://illustar.net/",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://illustar.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6051&menuCd=DOM_000000204012000000",
+            "status": "verified"
+          },
+          {
+            "url": "https://illustar.net/performance-list/LqANbYAp",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "일러스타 페스 12 2026 벡스코 제2전시장 4홀",
           "status": "verified",
@@ -1288,16 +2016,30 @@
       "title": "코믹월드 335 일산",
       "seriesKey": "comic-world",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://comicw.net/e/335/9",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://comicw.net/e/335/9",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "코믹월드 335 일산 2026 킨텍스 제1전시장",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -1372,6 +2114,24 @@
       "source": "https://www.k-illustrationfair.com/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.k-illustrationfair.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/magok/page/71",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/magok/72/21",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://front.maketicket.co.kr/ticket/GD2602839",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "K-일러스트레이션페어 마곡 2026 코엑스마곡",
           "status": "unresolved"
@@ -1455,6 +2215,16 @@
       "source": "https://comicw.net/c/338",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://comicw.net/c/338",
+            "status": "verified"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          }
+        ],
         "officialSourcesChecked": 2,
         "officialSourcesReachable": 2
       },
@@ -1504,12 +2274,45 @@
       "id": 52,
       "title": "2026 서울 일러스트코리아 in aT",
       "seriesKey": "illustration-korea-seoul-second",
-      "status": "verified",
+      "status": "auto-recheck",
+      "reason": "date-not-confirmed",
+      "nextCheck": "next scheduled run",
       "source": "https://illustrationkorea.co.kr/coex/",
       "verification": {
-        "status": "verified",
-        "officialSourcesChecked": 8,
-        "officialSourcesReachable": 8
+        "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/coex/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/exco/portfolio-items/magazine_detail90/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=214",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&#038;pageid=1&#038;uid=213",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&#038;pageid=1&#038;uid=215",
+            "status": "title-not-found"
+          }
+        ],
+        "fallback": {
+          "query": "2026 서울 일러스트코리아 in aT aT센터",
+          "status": "unresolved"
+        },
+        "reason": "date-not-confirmed",
+        "officialSourcesChecked": 6,
+        "officialSourcesReachable": 6
       },
       "discovery": {
         "query": "일러스트코리아 2028",
@@ -1545,9 +2348,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2026%20%EC%84%9C%EC%9A%B8%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20in%20aT",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
@@ -1575,15 +2379,16 @@
           "attempts": 1
         },
         {
-          "url": "https://illustrationkorea.co.kr/at/",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
+          "url": "https://search.naver.com/search.naver?where=nexearch&query=2026%20%EC%84%9C%EC%9A%B8%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20in%20aT%20aT%EC%84%BC%ED%84%B0",
+          "status": "unreachable",
+          "kind": "search",
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
-          "url": "https://illustrationkorea.co.kr/at/illustrationkorea2024/",
+          "url": "https://search.daum.net/search?q=2026%20%EC%84%9C%EC%9A%B8%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20in%20aT%20aT%EC%84%BC%ED%84%B0",
           "status": "ok",
-          "kind": "official",
+          "kind": "search",
           "attempts": 1
         }
       ]
@@ -1593,16 +2398,34 @@
       "title": "2026 광주 ACE Fair",
       "seriesKey": "gwangju-ace-fair",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://kdjcenter.gjto.or.kr/events/41611/view",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://kdjcenter.gjto.or.kr/events/41611/view",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.acefair.or.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.gicon.or.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://kdjcenter.gjto.or.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "2026 광주 ACE Fair 김대중컨벤션센터 전시장 A·B·C 및 다목적홀",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 4,
         "officialSourcesReachable": 4
       },
@@ -1640,15 +2463,17 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2026%20%EA%B4%91%EC%A3%BC%20ACE%20Fair",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=ACE%20Fair%202028",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=ACE%20Fair%202028",
@@ -1675,12 +2500,33 @@
       "id": 18,
       "title": "코믹월드 336 일산",
       "seriesKey": "comic-world",
-      "status": "verified",
+      "status": "auto-recheck",
+      "reason": "title-not-found",
+      "nextCheck": "next scheduled run",
       "source": "https://comicw.net/shop/item.php?it_id=1775781353",
       "verification": {
-        "status": "verified",
-        "officialSourcesChecked": 5,
-        "officialSourcesReachable": 5
+        "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://comicw.net/shop/item.php?it_id=1775781353",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          }
+        ],
+        "fallback": {
+          "query": "코믹월드 336 일산 2026 킨텍스 제1전시장",
+          "status": "unresolved"
+        },
+        "reason": "title-not-found",
+        "officialSourcesChecked": 3,
+        "officialSourcesReachable": 3
       },
       "discovery": {
         "query": "코믹월드 345",
@@ -1710,9 +2556,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20336%20%EC%9D%BC%EC%82%B0",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20345",
@@ -1728,15 +2575,16 @@
           "attempts": 1
         },
         {
-          "url": "https://comicw.net/c/400",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
+          "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20336%20%EC%9D%BC%EC%82%B0%202026%20%ED%82%A8%ED%85%8D%EC%8A%A4%20%EC%A0%9C1%EC%A0%84%EC%8B%9C%EC%9E%A5",
+          "status": "unreachable",
+          "kind": "search",
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
-          "url": "https://comicw.net/free/8876",
+          "url": "https://search.daum.net/search?q=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20336%20%EC%9D%BC%EC%82%B0%202026%20%ED%82%A8%ED%85%8D%EC%8A%A4%20%EC%A0%9C1%EC%A0%84%EC%8B%9C%EC%9E%A5",
           "status": "ok",
-          "kind": "official",
+          "kind": "search",
           "attempts": 1
         }
       ]
@@ -1749,6 +2597,25 @@
       "source": "https://akei.or.kr/bbs/board.php?bo_table=schedule&page=5&wr_id=104842",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://akei.or.kr/bbs/board.php?bo_table=schedule&page=5&wr_id=104842",
+            "status": "verified"
+          },
+          {
+            "url": "https://spp.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://spp.kr/SPP/110107/index.do",
+            "status": "source-unreachable",
+            "error": "HTTP 404"
+          },
+          {
+            "url": "https://akei.or.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "officialSourcesChecked": 4,
         "officialSourcesReachable": 3
       },
@@ -1787,15 +2654,17 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=SPP%20%EA%B5%AD%EC%A0%9C%EC%BD%98%ED%85%90%EC%B8%A0%EB%A7%88%EC%BC%93%202026",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=SPP%20%EA%B5%AD%EC%A0%9C%EC%BD%98%ED%85%90%EC%B8%A0%EB%A7%88%EC%BC%93%202027",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=SPP%20%EA%B5%AD%EC%A0%9C%EC%BD%98%ED%85%90%EC%B8%A0%EB%A7%88%EC%BC%93%202027",
@@ -1813,6 +2682,20 @@
       "source": "https://www.komacon.kr/comicsmuseum_m/guide/view.asp?b_code=26&b_sq=30710",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://www.komacon.kr/comicsmuseum_m/guide/view.asp?b_code=26&b_sq=30710",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.komacon.kr/b_sys/index.asp?b_code=1&nowPage=1",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.komacon.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -1844,15 +2727,17 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%A0%9C29%ED%9A%8C%20%EB%B6%80%EC%B2%9C%EA%B5%AD%EC%A0%9C%EB%A7%8C%ED%99%94%EC%B6%95%EC%A0%9C",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EB%B6%80%EC%B2%9C%EA%B5%AD%EC%A0%9C%EB%A7%8C%ED%99%94%EC%B6%95%EC%A0%9C%20%EC%A0%9C30%ED%9A%8C",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=%EB%B6%80%EC%B2%9C%EA%B5%AD%EC%A0%9C%EB%A7%8C%ED%99%94%EC%B6%95%EC%A0%9C%20%EC%A0%9C30%ED%9A%8C",
@@ -1866,17 +2751,33 @@
       "id": 21,
       "title": "코믹월드 337 울산",
       "seriesKey": "comic-world",
-      "status": "verified",
+      "status": "auto-recheck",
+      "reason": "title-not-found",
+      "nextCheck": "next scheduled run",
       "source": "https://comicw.net/g/pre.php?ca=20",
       "verification": {
-        "status": "verified",
+        "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://comicw.net/g/pre.php?ca=20",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "코믹월드 337 울산 2026 공식 행사장 안내 확인",
-          "status": "verified",
-          "source": "https://comicw.net/c/404"
+          "status": "unresolved"
         },
-        "officialSourcesChecked": 7,
-        "officialSourcesReachable": 7
+        "reason": "title-not-found",
+        "officialSourcesChecked": 3,
+        "officialSourcesReachable": 3
       },
       "discovery": {
         "query": "코믹월드 345",
@@ -1906,9 +2807,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20337%20%EC%9A%B8%EC%82%B0",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20345",
@@ -1924,39 +2826,16 @@
           "attempts": 1
         },
         {
-          "url": "https://comicw.net/free/9020",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
-        },
-        {
-          "url": "http://comicw.net/g/all.php?fare=337&keyword=%EC%8B%A0%EB%8D%B0%EB%A0%90%EB%9D%BC&clear_keyword=1",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
-        },
-        {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20337%20%EC%9A%B8%EC%82%B0%202026%20%EA%B3%B5%EC%8B%9D%20%ED%96%89%EC%82%AC%EC%9E%A5%20%EC%95%88%EB%82%B4%20%ED%99%95%EC%9D%B8",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20337%20%EC%9A%B8%EC%82%B0%202026%20%EA%B3%B5%EC%8B%9D%20%ED%96%89%EC%82%AC%EC%9E%A5%20%EC%95%88%EB%82%B4%20%ED%99%95%EC%9D%B8",
           "status": "ok",
           "kind": "search",
-          "attempts": 1
-        },
-        {
-          "url": "https://comicw.net/bbs/fair.php?f=337&n=8",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
-        },
-        {
-          "url": "https://comicw.net/c/404",
-          "status": "ok",
-          "kind": "official",
           "attempts": 1
         }
       ]
@@ -1971,13 +2850,23 @@
       "source": "https://illustar.net/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://illustar.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aEWSaw74mds",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "일러스타 페스 14 2026 킨텍스",
           "status": "unresolved"
         },
         "reason": "title-not-found",
-        "officialSourcesChecked": 3,
-        "officialSourcesReachable": 3
+        "officialSourcesChecked": 2,
+        "officialSourcesReachable": 2
       },
       "discovery": {
         "query": "일러스타 페스 17",
@@ -1995,9 +2884,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%83%80%20%ED%8E%98%EC%8A%A4%2014",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%83%80%20%ED%8E%98%EC%8A%A4%2017",
@@ -2013,16 +2903,11 @@
           "attempts": 1
         },
         {
-          "url": "https://illustar.net/performance-list",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
-        },
-        {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%83%80%20%ED%8E%98%EC%8A%A4%2014%202026%20%ED%82%A8%ED%85%8D%EC%8A%A4",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%83%80%20%ED%8E%98%EC%8A%A4%2014%202026%20%ED%82%A8%ED%85%8D%EC%8A%A4",
@@ -2043,16 +2928,76 @@
       "title": "제9회 어르니마켓",
       "seriesKey": "eorni-market",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "date-conflict",
       "nextCheck": "next scheduled run",
       "source": "https://www.instagram.com/toy_jjurus/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.instagram.com/toy_jjurus/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://blog.naver.com/uppie/224393503191",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://m.blog.naver.com/uppie/224393503191",
+            "status": "date-conflict",
+            "start": "2026-10-17",
+            "end": "2026-10-18"
+          },
+          {
+            "url": "https://blog.naver.com/vuilder",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://rss.blog.naver.com/vuilder.xml",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://www.instagram.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://blog.naver.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://m.blog.naver.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://rss.blog.naver.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://blog.naver.com/jeongss101/224453732281",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://blog.naver.com/vuilder/224428079851",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://blog.naver.com/nana345678/224444560659",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://blog.naver.com/zzatulipick/224428191709",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://blog.naver.com/jiana2002/224444674954",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "제9회 어르니마켓 2026 커먼그라운드 야외광장",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "date-conflict",
         "officialSourcesChecked": 14,
         "officialSourcesReachable": 14
       },
@@ -2194,16 +3139,48 @@
       "title": "문구생활산업전 SISOFAIR 2026",
       "seriesKey": "sisofair",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://www.coex.co.kr/exhibitions/%EC%A0%9C37%ED%9A%8C-%EC%84%9C%EC%9A%B8%EA%B5%AD%EC%A0%9C%EB%AC%B8%EA%B5%AC%EC%82%AC%EB%AC%B4%EC%9A%A9%ED%92%88%EC%A0%84%EC%8B%9C%ED%9A%8C/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.coex.co.kr/exhibitions/%EC%A0%9C37%ED%9A%8C-%EC%84%9C%EC%9A%B8%EA%B5%AD%EC%A0%9C%EB%AC%B8%EA%B5%AC%EC%82%AC%EB%AC%B4%EC%9A%A9%ED%92%88%EC%A0%84%EC%8B%9C%ED%9A%8C/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.sisofair.co.kr/",
+            "status": "source-unreachable",
+            "error": "fetch failed"
+          },
+          {
+            "url": "https://www.coex.co.kr/exhibitions/",
+            "status": "source-unreachable",
+            "error": "HTTP 404"
+          },
+          {
+            "url": "https://www.coexcenter.com/events/seoul-international-stationery-office-fair-2026/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/event/full-schedules/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coexcenter.com/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "문구생활산업전 SISOFAIR 2026 코엑스 B1홀",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 7,
         "officialSourcesReachable": 5
       },
@@ -2279,9 +3256,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EB%AC%B8%EA%B5%AC%EC%83%9D%ED%99%9C%EC%82%B0%EC%97%85%EC%A0%84%20SISOFAIR%202026%20%EC%BD%94%EC%97%91%EC%8A%A4%20B1%ED%99%80",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=%EB%AC%B8%EA%B5%AC%EC%83%9D%ED%99%9C%EC%82%B0%EC%97%85%EC%A0%84%20SISOFAIR%202026%20%EC%BD%94%EC%97%91%EC%8A%A4%20B1%ED%99%80",
@@ -2299,6 +3277,28 @@
       "source": "https://comicw.net/g/pre.php?ca=20",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://comicw.net/g/pre.php?ca=20",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/c/408",
+            "status": "verified"
+          },
+          {
+            "url": "http://comicw.net/g/all.php?keyword=%EB%8F%84%EB%A1%9C&clear_keyword=1&fare=338",
+            "status": "ambiguous-dates"
+          }
+        ],
         "officialSourcesChecked": 5,
         "officialSourcesReachable": 5
       },
@@ -2371,6 +3371,28 @@
       "source": "https://illustrationkorea.co.kr/incheon/visitors/guide/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/incheon/visitors/guide/",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/exco/portfolio-items/magazine_detail90/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=214",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/incheon/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "2026 인천 일러스트코리아 송도컨벤시아",
           "status": "unresolved"
@@ -2438,9 +3460,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2026%20%EC%9D%B8%EC%B2%9C%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20%EC%86%A1%EB%8F%84%EC%BB%A8%EB%B2%A4%EC%8B%9C%EC%95%84",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=2026%20%EC%9D%B8%EC%B2%9C%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20%EC%86%A1%EB%8F%84%EC%BB%A8%EB%B2%A4%EC%8B%9C%EC%95%84",
@@ -2460,6 +3483,16 @@
       "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3d700c01-0ab0-450f-9f0a-170a889655e8",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3d700c01-0ab0-450f-9f0a-170a889655e8",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://korean.visitkorea.or.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "부산일러스트레이션페어 V.7 2026 벡스코",
           "status": "unresolved"
@@ -2490,15 +3523,17 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EB%B6%80%EC%82%B0%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4%20V.7",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EB%B6%80%EC%82%B0%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4%20V.8",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=%EB%B6%80%EC%82%B0%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4%20V.8",
@@ -2529,8 +3564,30 @@
       "source": "https://m.comicw.net/c/416",
       "verification": {
         "status": "verified",
-        "officialSourcesChecked": 7,
-        "officialSourcesReachable": 7
+        "evidence": [
+          {
+            "url": "https://m.comicw.net/c/416",
+            "status": "verified"
+          },
+          {
+            "url": "https://comicw.net/g/pre.php?ca=20",
+            "status": "verified"
+          },
+          {
+            "url": "https://m.comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          }
+        ],
+        "officialSourcesChecked": 5,
+        "officialSourcesReachable": 5
       },
       "discovery": {
         "query": "코믹월드 345",
@@ -2572,9 +3629,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20339%20%EC%9D%BC%EC%82%B0",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20345",
@@ -2588,18 +3646,6 @@
           "status": "ok",
           "kind": "search",
           "attempts": 1
-        },
-        {
-          "url": "https://comicw.net/c/416",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
-        },
-        {
-          "url": "https://comicw.net/free/9265",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
         }
       ]
     },
@@ -2608,16 +3654,37 @@
       "title": "DesignerCon 2026",
       "seriesKey": "designercon-las-vegas",
       "status": "auto-recheck",
-      "reason": "source-unreachable",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://www.designercon.com/about/showinformation/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.designercon.com/about/showinformation/",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          },
+          {
+            "url": "https://www.designercon.com/about/faq-and-notes/",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          },
+          {
+            "url": "https://www.designercon.com/",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          },
+          {
+            "url": "https://dcon.eventround.com/events/3e029cb13f3b498aa6502f3debffe167",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "DesignerCon 2026 The Expo at World Market Center, Las Vegas",
           "status": "unresolved"
         },
-        "reason": "source-unreachable",
+        "reason": "title-not-found",
         "officialSourcesChecked": 4,
         "officialSourcesReachable": 1
       },
@@ -2652,9 +3719,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=DesignerCon%202026",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=DesignerCon%202027",
@@ -2697,8 +3765,22 @@
       "source": "https://www.finecharacter.kr/",
       "verification": {
         "status": "verified",
-        "officialSourcesChecked": 4,
-        "officialSourcesReachable": 4
+        "evidence": [
+          {
+            "url": "https://www.finecharacter.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://akei.or.kr/bbs/board.php?bo_table=schedule&page=10&sfl=wr_subject&sop=and&wr_id=104769",
+            "status": "verified"
+          },
+          {
+            "url": "https://akei.or.kr/",
+            "status": "title-not-found"
+          }
+        ],
+        "officialSourcesChecked": 3,
+        "officialSourcesReachable": 3
       },
       "discovery": {
         "query": "FineCharacter 2027",
@@ -2728,9 +3810,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%ED%8C%8C%EC%9D%B8%EC%BA%90%EB%A6%AD%ED%84%B0%202026",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=FineCharacter%202027",
@@ -2744,12 +3827,6 @@
           "status": "ok",
           "kind": "search",
           "attempts": 1
-        },
-        {
-          "url": "https://finecharacter.kr/",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
         }
       ]
     },
@@ -2761,6 +3838,32 @@
       "source": "https://animefestival.asia/afasg26/",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://animefestival.asia/afasg26/",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          },
+          {
+            "url": "https://animefestival.asia/",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          },
+          {
+            "url": "https://animefestival.asia/events/",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          },
+          {
+            "url": "https://www.suntecsingapore.com/visit-events/anime-festival-asia-afa-26-japan-pop-culture-now",
+            "status": "verified"
+          },
+          {
+            "url": "https://www1.ticketmaster.sg/activity/detail/26sg_afasingapore",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          }
+        ],
         "fallback": {
           "query": "Anime Festival Asia (AFA 26) 2026 Suntec Singapore Convention & Exhibition Centre, Halls 401–406",
           "status": "verified",
@@ -2820,9 +3923,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Anime%20Festival%20Asia%20(AFA%2026)%202026%20Suntec%20Singapore%20Convention%20%26%20Exhibition%20Centre%2C%20Halls%20401%E2%80%93406",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=Anime%20Festival%20Asia%20(AFA%2026)%202026%20Suntec%20Singapore%20Convention%20%26%20Exhibition%20Centre%2C%20Halls%20401%E2%80%93406",
@@ -2853,6 +3957,28 @@
       "source": "https://www.wefe.kr/about/info.php",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://www.wefe.kr/about/info.php",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.wefe.kr/",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://www.wefe.kr/support/notice_view.php?idx=17",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://www.wefe.kr/support/notice_view.php?idx=6",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://www.wefe.kr/support/notice_view.php?idx=5",
+            "status": "date-not-confirmed"
+          }
+        ],
         "officialSourcesChecked": 5,
         "officialSourcesReachable": 5
       },
@@ -2920,12 +4046,69 @@
       "id": 31,
       "title": "2026 콘텐츠IP 마켓",
       "seriesKey": "콘텐츠ip마켓",
-      "status": "verified",
+      "status": "auto-recheck",
+      "reason": "date-conflict",
+      "nextCheck": "next scheduled run",
       "source": "https://welcon.kocca.kr/mobile/ko/event/content-ip-market-2026--571",
       "verification": {
-        "status": "verified",
-        "officialSourcesChecked": 10,
-        "officialSourcesReachable": 10
+        "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://welcon.kocca.kr/mobile/ko/event/content-ip-market-2026--571",
+            "status": "verified"
+          },
+          {
+            "url": "https://ipmarket.kr/introduce/02.php",
+            "status": "verified"
+          },
+          {
+            "url": "https://ipmarket.kr/community/notice.php",
+            "status": "date-conflict",
+            "start": "2025-07-15",
+            "end": "2025-08-19"
+          },
+          {
+            "url": "https://welcon.kocca.kr/ko/event/schedule",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://welcon.kocca.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://ipmarket.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://ipmarket.kr/community/notice.php?admin_mode=read&no=102",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://ipmarket.kr/community/notice.php?admin_mode=read&no=93",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://ipmarket.kr/community/notice.php?admin_mode=read&no=92",
+            "status": "date-conflict",
+            "start": "2025-07-15",
+            "end": "2025-08-19"
+          },
+          {
+            "url": "https://ipmarket.kr/community/notice.php?admin_mode=read&no=91",
+            "status": "verified"
+          },
+          {
+            "url": "https://welcon.kocca.kr/ko/event/content-ip-market-2026--571",
+            "status": "verified"
+          }
+        ],
+        "fallback": {
+          "query": "2026 콘텐츠IP 마켓 코엑스 B홀",
+          "status": "unresolved"
+        },
+        "reason": "date-conflict",
+        "officialSourcesChecked": 11,
+        "officialSourcesReachable": 11
       },
       "discovery": {
         "query": "콘텐츠IP 마켓 2027",
@@ -3014,6 +4197,24 @@
           "status": "ok",
           "kind": "official",
           "attempts": 1
+        },
+        {
+          "url": "https://search.naver.com/search.naver?where=nexearch&query=2026%20%EC%BD%98%ED%85%90%EC%B8%A0IP%20%EB%A7%88%EC%BC%93%20%EC%BD%94%EC%97%91%EC%8A%A4%20B%ED%99%80",
+          "status": "ok",
+          "kind": "search",
+          "attempts": 1
+        },
+        {
+          "url": "https://search.daum.net/search?q=2026%20%EC%BD%98%ED%85%90%EC%B8%A0IP%20%EB%A7%88%EC%BC%93%20%EC%BD%94%EC%97%91%EC%8A%A4%20B%ED%99%80",
+          "status": "ok",
+          "kind": "search",
+          "attempts": 1
+        },
+        {
+          "url": "https://welcon.kocca.kr/ko/event/content-ip-market-2026--571",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
         }
       ]
     },
@@ -3027,6 +4228,16 @@
       "source": "https://www.agfkorea.com/event?idx=1",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.agfkorea.com/event?idx=1",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://www.agfkorea.com/",
+            "status": "date-not-confirmed"
+          }
+        ],
         "fallback": {
           "query": "AGF Korea 2026 킨텍스 제1전시장 1~5홀",
           "status": "unresolved"
@@ -3095,8 +4306,42 @@
       "source": "https://illustrationkorea.co.kr/suwon/exhibition/illustrationkorea2026/",
       "verification": {
         "status": "verified",
-        "officialSourcesChecked": 7,
-        "officialSourcesReachable": 7
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/suwon/exhibition/illustrationkorea2026/",
+            "status": "verified"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/exco/portfolio-items/magazine_detail90/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=214",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://suwonmesse.com/event_document/?kboard_id=5&mod=document&uid=702",
+            "status": "verified"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://suwonmesse.com/",
+            "status": "verified"
+          },
+          {
+            "url": "https://suwonmesse.com/event_document?uid=702&mod=document",
+            "status": "verified"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/suwon/visitors/guide/",
+            "status": "verified"
+          }
+        ],
+        "officialSourcesChecked": 8,
+        "officialSourcesReachable": 8
       },
       "discovery": {
         "query": "수원 일러스트코리아 Winter 2027",
@@ -3144,17 +4389,15 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2026%20%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20Winter",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20Winter%202027",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20Winter%202027",
@@ -3164,6 +4407,12 @@
         },
         {
           "url": "https://suwonmesse.com/event_document?uid=702&mod=document",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://illustrationkorea.co.kr/suwon/visitors/guide/",
           "status": "ok",
           "kind": "official",
           "attempts": 1
@@ -3178,6 +4427,44 @@
       "source": "https://m.comicw.net/c/421",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://m.comicw.net/c/421",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/340",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "verified"
+          },
+          {
+            "url": "https://m.comicw.net/",
+            "status": "verified"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/free/18133",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/free/18132",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/free/18130",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/free/9764",
+            "status": "date-not-confirmed"
+          }
+        ],
         "officialSourcesChecked": 9,
         "officialSourcesReachable": 9
       },
@@ -3272,6 +4559,40 @@
       "source": "https://m.comicw.net/notice_mg/68",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://m.comicw.net/notice_mg/68",
+            "status": "verified"
+          },
+          {
+            "url": "https://m.comicw.net/moongu/?f=36",
+            "status": "verified"
+          },
+          {
+            "url": "https://m.comicw.net/",
+            "status": "verified"
+          },
+          {
+            "url": "https://m.comicw.net/notice_mg/66",
+            "status": "verified"
+          },
+          {
+            "url": "https://m.comicw.net/notice_mg/73",
+            "status": "verified"
+          },
+          {
+            "url": "https://m.comicw.net/notice_mg/71",
+            "status": "verified"
+          },
+          {
+            "url": "https://m.comicw.net/notice_mg/69",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://m.comicw.net/notice_mg/67",
+            "status": "verified"
+          }
+        ],
         "officialSourcesChecked": 8,
         "officialSourcesReachable": 8
       },
@@ -3359,6 +4680,38 @@
       "source": "https://www.coex.co.kr/exhibitions/서울일러스트레이션페어v-22/",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://www.coex.co.kr/exhibitions/서울일러스트레이션페어v-22/",
+            "status": "verified"
+          },
+          {
+            "url": "https://seoulillustrationfair.co.kr/",
+            "status": "source-unreachable",
+            "error": "fetch failed"
+          },
+          {
+            "url": "https://stage-kr.visitseoul.net/exhibition/The-Seoul-Illustration-FairV22/KOP918qu3",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/event/full-schedules/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://stage-kr.visitseoul.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.coex.co.kr/exhibitions/%EC%84%9C%EC%9A%B8%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4v-23/",
+            "status": "source-unreachable",
+            "error": "HTTP 404"
+          }
+        ],
         "officialSourcesChecked": 7,
         "officialSourcesReachable": 5
       },
@@ -3445,13 +4798,51 @@
       "source": "https://comicw.net/d/booth.php",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://comicw.net/d/booth.php",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/d/mypageagree.php?f=341",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/shop/1794361687",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/shop/list.php?ca_id=30",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/shop/item.php?it_id=1794361687",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/shop/",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://comicw.net/free/18032",
+            "status": "date-not-confirmed"
+          }
+        ],
         "fallback": {
           "query": "코믹월드 341 일산 2027 일산 킨텍스 제1전시장",
           "status": "unresolved"
         },
         "reason": "date-not-confirmed",
-        "officialSourcesChecked": 4,
-        "officialSourcesReachable": 4
+        "officialSourcesChecked": 9,
+        "officialSourcesReachable": 9
       },
       "discovery": {
         "query": "코믹월드 345",
@@ -3487,10 +4878,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20341%20%EC%9D%BC%EC%82%B0",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20345",
@@ -3503,6 +4893,36 @@
           "url": "https://search.daum.net/search?q=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20345",
           "status": "ok",
           "kind": "search",
+          "attempts": 1
+        },
+        {
+          "url": "https://comicw.net/shop/1794361687",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://comicw.net/shop/list.php?ca_id=30",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://comicw.net/shop/item.php?it_id=1794361687",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://comicw.net/shop/",
+          "status": "ok",
+          "kind": "official",
+          "attempts": 1
+        },
+        {
+          "url": "https://comicw.net/free/18032",
+          "status": "ok",
+          "kind": "official",
           "attempts": 1
         },
         {
@@ -3527,8 +4947,38 @@
       "source": "https://k-illustrationfair.com/page/51",
       "verification": {
         "status": "verified",
-        "officialSourcesChecked": 10,
-        "officialSourcesReachable": 10
+        "evidence": [
+          {
+            "url": "https://k-illustrationfair.com/page/51",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/index.php",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/page/61",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://k-illustrationfair.com/",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/22/272",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://k-illustrationfair.com/22/272",
+            "status": "date-not-confirmed"
+          }
+        ],
+        "officialSourcesChecked": 7,
+        "officialSourcesReachable": 7
       },
       "discovery": {
         "query": "K-일러스트레이션페어 서울 2028",
@@ -3570,9 +5020,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=K-%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4%20%EC%84%9C%EC%9A%B8%202027",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=K-%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%ED%8E%98%EC%96%B4%20%EC%84%9C%EC%9A%B8%202028",
@@ -3598,24 +5049,6 @@
           "status": "ok",
           "kind": "official",
           "attempts": 1
-        },
-        {
-          "url": "http://k-illustrationfair.com/",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
-        },
-        {
-          "url": "http://www.k-illustrationfair.com/22/260",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
-        },
-        {
-          "url": "https://k-illustrationfair.com/22/268",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
         }
       ]
     },
@@ -3624,18 +5057,32 @@
       "title": "일러스타 페스 15",
       "seriesKey": "illustar-fes",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://starlike.kr/newsroom/illustar-fes-next",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://starlike.kr/newsroom/illustar-fes-next",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustar.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://starlike.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "일러스타 페스 15 2027 일산 킨텍스",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
-        "officialSourcesChecked": 4,
-        "officialSourcesReachable": 4
+        "reason": "title-not-found",
+        "officialSourcesChecked": 3,
+        "officialSourcesReachable": 3
       },
       "discovery": {
         "query": "일러스타 페스 17",
@@ -3665,9 +5112,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%83%80%20%ED%8E%98%EC%8A%A4%2015",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%83%80%20%ED%8E%98%EC%8A%A4%2017",
@@ -3684,20 +5132,15 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%83%80%20%ED%8E%98%EC%8A%A4%2015%202027%20%EC%9D%BC%EC%82%B0%20%ED%82%A8%ED%85%8D%EC%8A%A4",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%83%80%20%ED%8E%98%EC%8A%A4%2015%202027%20%EC%9D%BC%EC%82%B0%20%ED%82%A8%ED%85%8D%EC%8A%A4",
           "status": "ok",
           "kind": "search",
-          "attempts": 1
-        },
-        {
-          "url": "https://illustar.net/performance-list",
-          "status": "ok",
-          "kind": "official",
           "attempts": 1
         }
       ]
@@ -3710,6 +5153,20 @@
       "source": "https://comicw.net/e/342",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://comicw.net/e/342",
+            "status": "verified"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          }
+        ],
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -3766,16 +5223,34 @@
       "title": "코믹월드 343 울산",
       "seriesKey": "comic-world",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://comicw.net/free/9651",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://comicw.net/free/9651",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/g/pre.php?ca=20",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "코믹월드 343 울산 2027 세부 행사장 공식 발표 확인",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 4,
         "officialSourcesReachable": 4
       },
@@ -3833,9 +5308,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20343%20%EC%9A%B8%EC%82%B0%202027%20%EC%84%B8%EB%B6%80%20%ED%96%89%EC%82%AC%EC%9E%A5%20%EA%B3%B5%EC%8B%9D%20%EB%B0%9C%ED%91%9C%20%ED%99%95%EC%9D%B8",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=%EC%BD%94%EB%AF%B9%EC%9B%94%EB%93%9C%20343%20%EC%9A%B8%EC%82%B0%202027%20%EC%84%B8%EB%B6%80%20%ED%96%89%EC%82%AC%EC%9E%A5%20%EA%B3%B5%EC%8B%9D%20%EB%B0%9C%ED%91%9C%20%ED%99%95%EC%9D%B8",
@@ -3849,12 +5325,29 @@
       "id": 36,
       "title": "2027 대구 일러스트코리아",
       "seriesKey": "illustration-korea-daegu",
-      "status": "verified",
+      "status": "auto-recheck",
+      "reason": "date-not-confirmed",
+      "nextCheck": "next scheduled run",
       "source": "https://illustrationkorea.co.kr/",
       "verification": {
-        "status": "verified",
-        "officialSourcesChecked": 4,
-        "officialSourcesReachable": 4
+        "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/exco/visitors/guide/",
+            "status": "date-not-confirmed"
+          }
+        ],
+        "fallback": {
+          "query": "2027 대구 일러스트코리아 엑스코",
+          "status": "unresolved"
+        },
+        "reason": "date-not-confirmed",
+        "officialSourcesChecked": 2,
+        "officialSourcesReachable": 2
       },
       "discovery": {
         "query": "대구 일러스트코리아 2028",
@@ -3878,15 +5371,17 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2027%20%EB%8C%80%EA%B5%AC%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EB%8C%80%EA%B5%AC%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=%EB%8C%80%EA%B5%AC%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
@@ -3895,15 +5390,16 @@
           "attempts": 1
         },
         {
-          "url": "https://illustrationkorea.co.kr/exco/",
-          "status": "ok",
-          "kind": "official",
-          "attempts": 1
+          "url": "https://search.naver.com/search.naver?where=nexearch&query=2027%20%EB%8C%80%EA%B5%AC%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20%EC%97%91%EC%8A%A4%EC%BD%94",
+          "status": "unreachable",
+          "kind": "search",
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
-          "url": "https://illustrationkorea.co.kr/exco/exhibition/illustrationkorea2025/",
+          "url": "https://search.daum.net/search?q=2027%20%EB%8C%80%EA%B5%AC%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20%EC%97%91%EC%8A%A4%EC%BD%94",
           "status": "ok",
-          "kind": "official",
+          "kind": "search",
           "attempts": 1
         }
       ]
@@ -3913,16 +5409,34 @@
       "title": "코믹월드 344 수원",
       "seriesKey": "comic-world",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://comicw.net/e/344",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://comicw.net/e/344",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/342",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://comicw.net/e/345",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "코믹월드 344 수원 2027 세부 행사장 공식 발표 확인",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 4,
         "officialSourcesReachable": 4
       },
@@ -4001,6 +5515,24 @@
       "source": "https://licensing-china.hk.messefrankfurt.com/shenzhen/en.html",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://licensing-china.hk.messefrankfurt.com/shenzhen/en.html",
+            "status": "verified"
+          },
+          {
+            "url": "https://licensing-china.hk.messefrankfurt.com/shenzhen/en/planning-preparation/visitors.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://licensing-china.hk.messefrankfurt.com/",
+            "status": "verified"
+          },
+          {
+            "url": "https://licensing-china.hk.messefrankfurt.com/shenzhen/en/planning-preparation/exhibitors.html",
+            "status": "verified"
+          }
+        ],
         "officialSourcesChecked": 4,
         "officialSourcesReachable": 4
       },
@@ -4061,16 +5593,26 @@
       "title": "Bologna Licensing Trade Fair / Kids 2027",
       "seriesKey": "bologna-licensing-trade-fair",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://www.bolognachildrensbookfair.com/en/about/bologna-licensing-trade-fair/10822.html",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.bolognachildrensbookfair.com/en/about/bologna-licensing-trade-fair/10822.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.bolognachildrensbookfair.com/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "Bologna Licensing Trade Fair / Kids 2027 볼로냐 피에레",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 2,
         "officialSourcesReachable": 2
       },
@@ -4133,16 +5675,30 @@
       "title": "2027 수원 일러스트코리아",
       "seriesKey": "illustration-korea-suwon",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/suwon/media/notice/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "2027 수원 일러스트코리아 수원메쎄",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -4174,15 +5730,17 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2027%20%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.daum.net/search?q=%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
@@ -4192,10 +5750,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2027%20%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20%EC%88%98%EC%9B%90%EB%A9%94%EC%8E%84",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=2027%20%EC%88%98%EC%9B%90%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%20%EC%88%98%EC%9B%90%EB%A9%94%EC%8E%84",
@@ -4210,16 +5767,52 @@
       "title": "홍콩 국제 라이선싱쇼 2027",
       "seriesKey": "hong-kong-international-licensing-show",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://www.investhk.gov.hk/en/events/hong-kong-international-licensing-show-and-asian-licensing-conference-2027/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.investhk.gov.hk/en/events/hong-kong-international-licensing-show-and-asian-licensing-conference-2027/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/event/hklicensingshow/en/events-at-a-glance",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/event/hklicensingshow/en/programme",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/event/hklicensingshow/en",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://partnernet.hktb.com/middleeast/en/destination/events_festivals/index.html?eventID=90062",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          },
+          {
+            "url": "https://www.investhk.gov.hk/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.hktdc.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://partnernet.hktb.com/",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          }
+        ],
         "fallback": {
           "query": "홍콩 국제 라이선싱쇼 2027 홍콩 컨벤션 전시센터(HKCEC)",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 8,
         "officialSourcesReachable": 6
       },
@@ -4321,16 +5914,30 @@
       "title": "일러스타 페스 16",
       "seriesKey": "illustar-fes",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://starlike.kr/newsroom/illustar-fes-next",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://starlike.kr/newsroom/illustar-fes-next",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustar.net/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://starlike.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "일러스타 페스 16 2027 일산 킨텍스",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -4399,16 +6006,38 @@
       "title": "Licensing Expo 2027 라스베이거스",
       "seriesKey": "licensing-expo-las-vegas",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://www.licensingexpo.com/en/home.html?id=10151",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.licensingexpo.com/en/home.html?id=10151",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.licensingexpo.com/en/home.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://licensinginternational.org/events/li-lounge-at-licensing-expo/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.licensingexpo.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://licensinginternational.org/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "Licensing Expo 2027 라스베이거스 Mandalay Bay Convention Center, Las Vegas",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 5,
         "officialSourcesReachable": 5
       },
@@ -4452,9 +6081,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Licensing%20Expo%202027%20%EB%9D%BC%EC%8A%A4%EB%B2%A0%EC%9D%B4%EA%B1%B0%EC%8A%A4",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Licensing%20Expo%202028",
@@ -4471,10 +6101,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Licensing%20Expo%202027%20%EB%9D%BC%EC%8A%A4%EB%B2%A0%EC%9D%B4%EA%B1%B0%EC%8A%A4%20Mandalay%20Bay%20Convention%20Center%2C%20Las%20Vegas",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=Licensing%20Expo%202027%20%EB%9D%BC%EC%8A%A4%EB%B2%A0%EC%9D%B4%EA%B1%B0%EC%8A%A4%20Mandalay%20Bay%20Convention%20Center%2C%20Las%20Vegas",
@@ -4492,6 +6121,22 @@
       "source": "https://designerconpasadena.com/show-info/",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://designerconpasadena.com/show-info/",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          },
+          {
+            "url": "https://designerconpasadena.com/",
+            "status": "source-unreachable",
+            "error": "HTTP 403"
+          },
+          {
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSevwvxCOTD15eQgOdcWvwpPS6vQ-r3vZOGaRY7AFOD2MIJ3cw/viewform",
+            "status": "verified"
+          }
+        ],
         "fallback": {
           "query": "DesignerCon Pasadena 2027 Pasadena Convention Center, California",
           "status": "verified",
@@ -4524,17 +6169,15 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=DesignerCon%20Pasadena%202027",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=DesignerCon%20Pasadena%202028",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=DesignerCon%20Pasadena%202028",
@@ -4568,16 +6211,30 @@
       "title": "2027 서울 일러스트코리아 상반기",
       "seriesKey": "illustration-korea-seoul-first",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/at/media/notice/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "2027 서울 일러스트코리아 상반기 aT센터",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -4647,16 +6304,30 @@
       "title": "Licensing Japan 2027",
       "seriesKey": "licensing-japan",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://www.content-tokyo.jp/hub/ja-jp/visit/lj.html",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.content-tokyo.jp/hub/ja-jp/visit/lj.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.content-tokyo.jp/hub/ja-jp/about.html",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.content-tokyo.jp/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "Licensing Japan 2027 도쿄 빅사이트",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -4688,10 +6359,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Licensing%20Japan%202027",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%B0%20%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%202028",
@@ -4707,10 +6377,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Licensing%20Japan%202027%20%EB%8F%84%EC%BF%84%20%EB%B9%85%EC%82%AC%EC%9D%B4%ED%8A%B8",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=Licensing%20Japan%202027%20%EB%8F%84%EC%BF%84%20%EB%B9%85%EC%82%AC%EC%9D%B4%ED%8A%B8",
@@ -4725,16 +6394,26 @@
       "title": "Licensing Expo Shanghai 2027",
       "seriesKey": "licensing-expo-shanghai",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://www.licensingexpochina.com/show/about",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.licensingexpochina.com/show/about",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.licensingexpochina.com/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "Licensing Expo Shanghai 2027 National Exhibition and Convention Center, Shanghai",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 2,
         "officialSourcesReachable": 2
       },
@@ -4800,6 +6479,20 @@
       "source": "https://www.k-illustrationfair.com/busan/page/51",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://www.k-illustrationfair.com/busan/page/51",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.k-illustrationfair.com/busan/page/31",
+            "status": "verified"
+          }
+        ],
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -4859,8 +6552,26 @@
       "source": "https://illustrationkorea.co.kr/dcc/exhibition/illustrationkorea2027/",
       "verification": {
         "status": "verified",
-        "officialSourcesChecked": 3,
-        "officialSourcesReachable": 3
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/dcc/exhibition/illustrationkorea2027/",
+            "status": "verified"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/dcc/visitors/guide/",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/dcc/",
+            "status": "date-not-confirmed"
+          }
+        ],
+        "officialSourcesChecked": 4,
+        "officialSourcesReachable": 4
       },
       "discovery": {
         "query": "대전 일러스트코리아 2028",
@@ -4897,15 +6608,20 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EB%8C%80%EC%A0%84%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=%EB%8C%80%EC%A0%84%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
           "status": "ok",
           "kind": "search",
+          "attempts": 1
+        },
+        {
+          "url": "https://illustrationkorea.co.kr/dcc/",
+          "status": "ok",
+          "kind": "official",
           "attempts": 1
         }
       ]
@@ -4918,6 +6634,24 @@
       "source": "https://clik.nanet.go.kr/event/detail.do?eventId=2614198",
       "verification": {
         "status": "verified",
+        "evidence": [
+          {
+            "url": "https://clik.nanet.go.kr/event/detail.do?eventId=2614198",
+            "status": "verified"
+          },
+          {
+            "url": "https://www.acefair.or.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.gicon.or.kr/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://clik.nanet.go.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "officialSourcesChecked": 4,
         "officialSourcesReachable": 4
       },
@@ -4955,16 +6689,16 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2027%20ACE%20Fair",
+          "status": "ok",
+          "kind": "search",
+          "attempts": 1
+        },
+        {
+          "url": "https://search.naver.com/search.naver?where=nexearch&query=ACE%20Fair%202028",
           "status": "unreachable",
           "kind": "search",
           "attempts": 1,
           "error": "HTTP 403"
-        },
-        {
-          "url": "https://search.naver.com/search.naver?where=nexearch&query=ACE%20Fair%202028",
-          "status": "ok",
-          "kind": "search",
-          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=ACE%20Fair%202028",
@@ -4984,6 +6718,16 @@
       "source": "https://www.brandlicensing.eu/",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://www.brandlicensing.eu/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://www.brandlicensing.eu/attend/register-interest/",
+            "status": "date-not-confirmed"
+          }
+        ],
         "fallback": {
           "query": "Brand Licensing Europe 2027 엑셀 런던",
           "status": "unresolved"
@@ -5034,10 +6778,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=Brand%20Licensing%20Europe%202027%20%EC%97%91%EC%85%80%20%EB%9F%B0%EB%8D%98",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=Brand%20Licensing%20Europe%202027%20%EC%97%91%EC%85%80%20%EB%9F%B0%EB%8D%98",
@@ -5057,6 +6800,20 @@
       "source": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/incheon/",
+            "status": "date-not-confirmed"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "2027 인천 일러스트코리아 송도컨벤시아",
           "status": "unresolved"
@@ -5093,10 +6850,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=2027%20%EC%9D%B8%EC%B2%9C%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%9D%B8%EC%B2%9C%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%202028",
@@ -5131,16 +6887,30 @@
       "title": "2027 서울 일러스트코리아 하반기",
       "seriesKey": "illustration-korea-seoul-second",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "title-not-found",
       "nextCheck": "next scheduled run",
       "source": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
       "verification": {
         "status": "auto-recheck",
+        "evidence": [
+          {
+            "url": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&pageid=1&uid=1",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/at/media/notice/",
+            "status": "title-not-found"
+          },
+          {
+            "url": "https://illustrationkorea.co.kr/",
+            "status": "title-not-found"
+          }
+        ],
         "fallback": {
           "query": "2027 서울 일러스트코리아 하반기 aT센터",
           "status": "unresolved"
         },
-        "reason": "date-not-confirmed",
+        "reason": "title-not-found",
         "officialSourcesChecked": 3,
         "officialSourcesReachable": 3
       },
@@ -5210,14 +6980,15 @@
       "title": "2026 경기국제웹툰페어",
       "seriesKey": "경기국제웹툰페어",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "awaiting-announcement",
       "nextCheck": "next scheduled run",
       "source": "https://www.webtoonfair.com/main.do",
       "verification": {
         "status": "auto-recheck",
-        "reason": "date-not-confirmed",
+        "evidence": [],
+        "reason": "awaiting-announcement",
         "officialSourcesChecked": 7,
-        "officialSourcesReachable": 5
+        "officialSourcesReachable": 4
       },
       "discovery": {
         "query": "경기국제웹툰페어 2027",
@@ -5244,7 +7015,7 @@
           "url": "https://www.kintex.com/web/ko/event/list.do",
           "status": "ok",
           "kind": "official",
-          "attempts": 1
+          "attempts": 3
         },
         {
           "url": "https://www.akei.or.kr/bbs/board.php?bo_table=schedule",
@@ -5261,9 +7032,10 @@
         },
         {
           "url": "https://www.kintex.com/",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "official",
-          "attempts": 1
+          "attempts": 3,
+          "error": "The operation was aborted due to timeout"
         },
         {
           "url": "https://www.akei.or.kr/",
@@ -5298,12 +7070,13 @@
       "title": "캐릭터 라이선싱 페어 2027",
       "seriesKey": "character-licensing-fair-korea",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "awaiting-announcement",
       "nextCheck": "next scheduled run",
       "source": "https://www.youtube.com/watch?v=i3xTbdxvPRo",
       "verification": {
         "status": "auto-recheck",
-        "reason": "date-not-confirmed",
+        "evidence": [],
+        "reason": "awaiting-announcement",
         "officialSourcesChecked": 6,
         "officialSourcesReachable": 5
       },
@@ -5354,10 +7127,9 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=%EC%BA%90%EB%A6%AD%ED%84%B0%20%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8B%B1%20%ED%8E%98%EC%96%B4%202027",
-          "status": "unreachable",
+          "status": "ok",
           "kind": "search",
-          "attempts": 1,
-          "error": "HTTP 403"
+          "attempts": 1
         },
         {
           "url": "https://search.daum.net/search?q=%EC%BA%90%EB%A6%AD%ED%84%B0%20%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8B%B1%20%ED%8E%98%EC%96%B4%202027",
@@ -5372,12 +7144,13 @@
       "title": "K-콘텐츠 바이브 in 베트남",
       "seriesKey": "k-content-vibe-vietnam",
       "status": "auto-recheck",
-      "reason": "date-not-confirmed",
+      "reason": "awaiting-announcement",
       "nextCheck": "next scheduled run",
       "source": "https://welcon.kocca.kr/mobile/ko/event/schedule",
       "verification": {
         "status": "auto-recheck",
-        "reason": "date-not-confirmed",
+        "evidence": [],
+        "reason": "awaiting-announcement",
         "officialSourcesChecked": 4,
         "officialSourcesReachable": 4
       },
@@ -5415,9 +7188,10 @@
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=K-%EC%BD%98%ED%85%90%EC%B8%A0%20%EB%B0%94%EC%9D%B4%EB%B8%8C%20in%20%EB%B2%A0%ED%8A%B8%EB%82%A8",
-          "status": "ok",
+          "status": "unreachable",
           "kind": "search",
-          "attempts": 1
+          "attempts": 1,
+          "error": "HTTP 403"
         },
         {
           "url": "https://search.naver.com/search.naver?where=nexearch&query=K-%EC%BD%98%ED%85%90%EC%B8%A0%20%EB%B0%94%EC%9D%B4%EB%B8%8C%202026",
