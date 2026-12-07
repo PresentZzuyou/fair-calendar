@@ -11,7 +11,8 @@ const seriesOf=fair=>fair.seriesKey||(/코믹월드/i.test(fair.title)?"comic-wo
 const editionOf=value=>Number(value.match(/제\s*(\d+)\s*회/)?.[1]||value.match(/v\.?\s*(\d+)/i)?.[1]||value.match(/(?:코믹월드|일러스타\s*페스)\s*(\d+)/i)?.[1]||0);
 const editionStyle=value=>/제\s*\d+\s*회/.test(value)?"ordinal":/v\.?\s*\d+/i.test(value)?"version":/코믹월드\s*\d+/i.test(value)?"comic-world":/일러스타\s*페스\s*\d+/i.test(value)?"illustar-fes":null;
 const discoveryName=fair=>fair.discoveryQuery||(/코믹월드/i.test(fair.title)?"코믹월드":/일러스타\s*페스/i.test(fair.title)?"일러스타 페스":(fair.crawlKeywords?.[0]||fair.title||fair.short).replace(/20\d{2}/g,"").replace(/제\s*\d+\s*회/g,"").replace(/v\.?\s*\d+/gi,"").trim());
-const discoveryPlan=fair=>{const seriesKey=seriesOf(fair),existing=fairs.filter(item=>seriesOf(item)===seriesKey),latestYear=Math.max(new Date().getUTCFullYear()-1,...existing.filter(item=>item.start||!item.scheduledMonth).map(item=>Number(item.start?.slice(0,4)||item.title.match(/20\d{2}/)?.[0]||0))),latestEdition=Math.max(0,...existing.map(item=>editionOf(item.title))),style=existing.map(item=>editionStyle(item.title)).find(Boolean)||null,nextMarker=latestEdition?(/comic-world|illustar-fes/.test(style||"")?String(latestEdition+1):style==="version"?`V.${latestEdition+1}`:`제${latestEdition+1}회`):String(latestYear+1),query=`${discoveryName(fair)} ${nextMarker}`.trim();return{seriesKey,latestYear,latestEdition,style,nextMarker,query,url:`https://search.naver.com/search.naver?where=nexearch&query=${encodeURIComponent(query)}`}};
+const pendingYear=fair=>fair.start?null:fair.scheduledYear||Number(fair.scheduledMonth?.slice(0,4))||null;
+const discoveryPlan=fair=>{const seriesKey=seriesOf(fair),existing=fairs.filter(item=>seriesOf(item)===seriesKey),latestYear=Math.max(new Date().getUTCFullYear()-1,...existing.filter(item=>!pendingYear(item)).map(item=>Number(item.start?.slice(0,4)||item.title.match(/20\d{2}/)?.[0]||0))),latestEdition=Math.max(0,...existing.map(item=>editionOf(item.title))),style=existing.map(item=>editionStyle(item.title)).find(Boolean)||null,nextMarker=latestEdition?(/comic-world|illustar-fes/.test(style||"")?String(latestEdition+1):style==="version"?`V.${latestEdition+1}`:`제${latestEdition+1}회`):String(latestYear+1),query=`${discoveryName(fair)} ${nextMarker}`.trim();return{seriesKey,latestYear,latestEdition,style,nextMarker,query,url:`https://search.naver.com/search.naver?where=nexearch&query=${encodeURIComponent(query)}`}};
 const titleForYear=(value,year)=>/20\d{2}/.test(value)?value.replace(/20\d{2}/,year):`${value} ${year}`;
 const titleForEdition=(value,edition)=>/제\s*\d+\s*회/.test(value)?value.replace(/제\s*\d+\s*회/,`제${edition}회`):/v\.?\s*\d+/i.test(value)?value.replace(/v\.?\s*\d+/i,`V.${edition}`):/(코믹월드|일러스타\s*페스)\s*\d+/i.test(value)?value.replace(/((?:코믹월드|일러스타\s*페스)\s*)\d+/i,`$1${edition}`):value;
 const iso=(y,m,d)=>`${y}-${String(m).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
@@ -165,22 +166,23 @@ for (let offset = 0; offset < registered.length; offset += 6) {
   const checks = await fetchSources(fair, plan);
   const titles = [fair.title, ...(fair.verificationTitles || [])];
   const assess = pages => pages.filter(page => page.kind === "official").map(page => checkSchedule(page, fair, titles));
-  const primary = fair.start ? assess(checks) : [];
+  const hadSchedule = Boolean(fair.start);
+  const primary = hadSchedule ? assess(checks) : [];
   const needsSearch = fair.start && (!primary.some(check => check.status === "verified") ||
    primary.some(check => check.status === "date-conflict"));
   const fallback = needsSearch ? await searchRegisteredSchedule(fair, checks) : null;
   const evidence = [...primary, ...assess(fallback?.checks || [])];
-  return {checks, evidence, fallback};
+  return {checks, evidence, fallback, hadSchedule};
  }));
  for (const [index, {fair, plan}] of batch.entries()) {
   const key = `${normalize(fair.title)}|${fair.start}`;
-  const {checks, evidence, fallback} = sourceChecks[index];
+  const {checks, evidence, fallback, hadSchedule} = sourceChecks[index];
   const confirmed = evidence.find(check => check.status === "verified");
   const conflicts = evidence.filter(check => check.status === "date-conflict");
   const reason = duplicateKeys.get(key) > 1 ? "duplicate"
    : conflicts.length ? "date-conflict"
    : confirmed ? null
-   : !fair.start ? "awaiting-announcement"
+   : !hadSchedule ? "awaiting-announcement"
    : evidence.some(check => check.status === "ambiguous-dates") ? "ambiguous-dates"
    : evidence.some(check => check.status === "date-not-confirmed") ? "date-not-confirmed"
    : evidence.some(check => check.status === "title-not-found") ? "title-not-found"
@@ -208,8 +210,7 @@ for (let offset = 0; offset < registered.length; offset += 6) {
      .sort((left, right) => (right.start || "").localeCompare(left.start || ""))[0];
     const title = nextEdition ? titleForEdition(latest.title, nextEdition) : titleForYear(latest.title, nextYear);
     const short = nextEdition ? titleForEdition(latest.short, nextEdition) : titleForYear(latest.short, nextYear);
-    const pending = fairs.find(item => seriesOf(item) === seriesKey && !item.start &&
-     item.scheduledMonth?.startsWith(`${nextYear}-`));
+    const pending = fairs.find(item => seriesOf(item) === seriesKey && pendingYear(item) === nextYear);
     const entry = pending || {
      ...latest, id: Math.max(...fairs.map(item => item.id)) + 1, title, short, ...eventDate,
      venue: "세부 행사장 공식 발표 확인", fee: "공식 안내 확인", source: detailPage.url,
@@ -219,6 +220,7 @@ for (let offset = 0; offset < registered.length; offset += 6) {
     if (pending) {
      Object.assign(pending, eventDate, {source: detailPage.url, verifiedAt: checkedAt.slice(0, 10)});
      delete pending.scheduledMonth;
+     delete pending.scheduledYear;
     } else {
      fairs.push(entry);
     }
@@ -257,7 +259,7 @@ const unavailable = results.filter(result => result.verification.officialSources
 const today = new Intl.DateTimeFormat("sv-SE", {timeZone: "Asia/Seoul"}).format(new Date(checkedAt));
 const manualReview = results.flatMap(result => {
  const fair = fairs.find(item => item.id === result.id);
- if (!result.reason || !fair.start || (fair.end || fair.start) < today) return [];
+ if (!result.reason || result.reason === "awaiting-announcement" || !fair.start || (fair.end || fair.start) < today) return [];
  return [{
   title: result.title, reason: result.reason, start: fair.start, end: fair.end, source: result.source,
   evidence: result.verification.evidence,

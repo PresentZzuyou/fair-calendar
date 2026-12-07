@@ -930,14 +930,15 @@
     "icon": "●",
     "fee": "공식 안내 확인",
     "organizer": "AGF Korea 조직위원회",
-    "description": "애니메이션, 게임과 버추얼 콘텐츠를 소개하는 행사입니다.",
-    "source": "https://www.agfkorea.com/event?idx=1",
+    "description": "애니메이션·게임·버추얼 콘텐츠를 소개하는 AGF 페스타입니다.",
+    "source": "https://agfkorea.com/event",
     "crawlSources": [
-      "https://www.agfkorea.com/"
+      "https://agfkorea.com/"
     ],
     "annual": true,
     "seriesKey": "agf-korea",
-    "verifiedAt": "2026-11-23"
+    "verifiedAt": "2026-11-23",
+    "discoveryQuery": "Anime X Game Festival"
   },
   {
     "id": 56,
@@ -1733,5 +1734,30 @@
     "seriesKey": "k-content-vibe-vietnam",
     "variableVenue": true,
     "verifiedAt": "2026-11-23"
+  },
+  {
+    "id": 68,
+    "title": "AGF Korea 2027",
+    "short": "AGF Korea",
+    "start": "",
+    "end": "",
+    "venue": "공식 발표 예정",
+    "area": "지역 미정",
+    "category": "캐릭터",
+    "color": "#f8d55c",
+    "text": "#111315",
+    "icon": "●",
+    "fee": "공식 발표 예정",
+    "organizer": "AGF Korea 조직위원회",
+    "description": "애니메이션·게임·버추얼 콘텐츠를 소개하는 AGF 페스타입니다.",
+    "source": "https://agfkorea.com/",
+    "crawlSources": [
+      "https://agfkorea.com/"
+    ],
+    "annual": true,
+    "seriesKey": "agf-korea",
+    "verifiedAt": "2026-12-07",
+    "discoveryQuery": "Anime X Game Festival",
+    "scheduledYear": 2027
   }
 ]
