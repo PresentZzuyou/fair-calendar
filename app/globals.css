@@ -149,3 +149,5 @@ body{background:#fff;color:#333}
 
 /* 본문 기본 굵기 300 */
 body{font-weight:400}
+
+input,textarea,select{font-size:14px!important;font-weight:400!important;color:#c0c0c8!important}input::placeholder,textarea::placeholder{color:#c0c0c8!important}
