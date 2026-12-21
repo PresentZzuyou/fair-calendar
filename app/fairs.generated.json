@@ -1138,30 +1138,6 @@
     "verifiedAt": "2026-12-21"
   },
   {
-    "id": 35,
-    "title": "코믹월드 343 울산",
-    "short": "코믹월드 343",
-    "start": "2027-02-13",
-    "end": "2027-02-14",
-    "venue": "세부 행사장 공식 발표 확인",
-    "area": "울산",
-    "category": "일러스트",
-    "color": "#e9dc9a",
-    "text": "#111315",
-    "icon": "●",
-    "fee": "공식 예매처 확인",
-    "organizer": "코믹월드",
-    "description": "울산에서 열리는 코믹월드 정기 동인·일러스트·캐릭터 굿즈 행사입니다.",
-    "source": "https://comicw.net/free/9651",
-    "verifiedAt": "2026-11-23",
-    "crawlSources": [
-      "https://comicw.net/g/pre.php?ca=20",
-      "https://comicw.net/free/9651"
-    ],
-    "annual": true,
-    "seriesKey": "comic-world"
-  },
-  {
     "id": 36,
     "title": "2027 대구 일러스트코리아",
     "short": "대구 일러스트코리아",
@@ -1189,12 +1165,35 @@
     "verifiedAt": "2026-12-19"
   },
   {
+    "id": 35,
+    "title": "코믹월드 343 부산",
+    "short": "코믹월드 343",
+    "start": "2027-02-27",
+    "end": "2027-02-28",
+    "venue": "벡스코 제1전시장",
+    "area": "부산",
+    "category": "일러스트",
+    "color": "#e9dc9a",
+    "text": "#111315",
+    "icon": "●",
+    "fee": "공식 예매처 확인",
+    "organizer": "코믹월드",
+    "description": "부산에서 열리는 코믹월드 정기 동인·일러스트·캐릭터 굿즈 행사입니다.",
+    "source": "https://comicw.net/free/9651",
+    "verifiedAt": "2026-12-21",
+    "crawlSources": [
+      "https://comicw.net/free/9651"
+    ],
+    "annual": true,
+    "seriesKey": "comic-world"
+  },
+  {
     "id": 62,
-    "title": "코믹월드 344 수원",
-    "short": "코믹월드 수원",
+    "title": "코믹월드 344 일산",
+    "short": "코믹월드 일산",
     "start": "2027-03-20",
     "end": "2027-03-21",
-    "venue": "세부 행사장 공식 발표 확인",
+    "venue": "일산 킨텍스",
     "area": "경기",
     "category": "일러스트",
     "color": "#e9dc9a",
@@ -1202,15 +1201,14 @@
     "icon": "●",
     "fee": "공식 안내 확인",
     "organizer": "코믹월드",
-    "description": "수원에서 열리는 동인 작품 전시·교류와 코스프레 행사입니다.",
+    "description": "일산에서 열리는 동인 작품 전시·교류와 코스프레 행사입니다.",
     "source": "https://comicw.net/e/344",
     "crawlSources": [
-      "https://comicw.net/",
-      "https://comicw.net/e/342"
+      "https://comicw.net/"
     ],
     "annual": true,
     "seriesKey": "comic-world",
-    "verifiedAt": "2026-12-01"
+    "verifiedAt": "2026-12-21"
   },
   {
     "area": "해외",
