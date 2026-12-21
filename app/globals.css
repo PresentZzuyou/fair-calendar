@@ -113,3 +113,29 @@ body{background:#fff;color:#333}
 .hero-submit:hover{background:#0070d6!important}
 /* Keep nav on the right so it doesn't collide with the centered brand */
 .topbar nav{margin:0 0 0 auto}
+
+/* Embossed card treatment (matches Emotips home) */
+.calendar-section,.search-section,.list-section{
+  background:#fff;border:1px solid #eef0f6;border-radius:22px;
+  box-shadow:0 1px 2px rgba(35,24,21,.04),0 6px 14px rgba(35,24,21,.06),0 14px 30px rgba(11,139,255,.12)
+}
+.calendar-wrap{border:1px solid #eef0f6;box-shadow:inset 0 2px 6px rgba(35,24,21,.04)}
+.filters select,.month-title button{
+  border:1px solid #eef0f6;background:#fff;
+  box-shadow:0 1px 2px rgba(35,24,21,.04),0 4px 10px rgba(35,24,21,.07)
+}
+.month-title button:hover,.filters select:hover{box-shadow:0 2px 4px rgba(35,24,21,.05),0 8px 16px rgba(35,24,21,.10)}
+.month-title button:active{box-shadow:inset 0 2px 4px rgba(35,24,21,.12)}
+.search-box{border:1px solid #eef0f6;background:#fff;box-shadow:inset 0 2px 6px rgba(35,24,21,.06)}
+.search-box:focus-within{border-color:#0b8bff;box-shadow:0 0 0 3px rgba(11,139,255,.12),inset 0 2px 6px rgba(35,24,21,.04)}
+.search-results{border:1px solid #eef0f6;box-shadow:0 1px 2px rgba(35,24,21,.04),0 6px 14px rgba(35,24,21,.06)}
+.fair-row{background:#fff;border:1px solid #eef0f6;border-radius:16px;margin-bottom:10px;
+  box-shadow:0 1px 2px rgba(35,24,21,.04),0 4px 10px rgba(35,24,21,.06)}
+.fair-rows{border-top:none}
+.fair-row:hover{background:#fff;box-shadow:0 2px 4px rgba(35,24,21,.05),0 10px 22px rgba(35,24,21,.08),0 16px 30px rgba(11,139,255,.14);transform:translateY(-2px)}
+.hero-credit{background:#fff;box-shadow:0 1px 2px rgba(35,24,21,.05),0 4px 10px rgba(35,24,21,.08);border:1px solid #eef0f6}
+.hero-submit{border:none;box-shadow:0 1px 2px rgba(35,24,21,.08),0 6px 14px rgba(11,139,255,.30)}
+.fab{box-shadow:0 1px 2px rgba(35,24,21,.06),0 6px 14px rgba(35,24,21,.12)}
+.home-btn{box-shadow:0 1px 2px rgba(35,24,21,.04),0 4px 10px rgba(35,24,21,.07);border-color:#eef0f6}
+.detail{box-shadow:-10px 0 40px rgba(35,24,21,.15)}
+.source-link{box-shadow:0 1px 2px rgba(35,24,21,.08),0 6px 14px rgba(11,139,255,.30)}
